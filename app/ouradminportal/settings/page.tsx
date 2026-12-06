@@ -111,8 +111,10 @@ export default function SettingsPage() {
   const [userNotifMessage, setUserNotifMessage] = useState("");
   const [userNotifSending, setUserNotifSending] = useState(false);
 
-  // Payment Gateway states (Default strictly Cashfree or Manual)
-  const [activeGateway, setActiveGateway] = useState<"cashfree" | "bokapg" | "bulkpe" | "manual">("manual");
+  // Payment Gateway states (initialized from server, never default-saved before load)
+  const [activeGateway, setActiveGateway] = useState<"cashfree" | "bokapg" | "bulkpe" | "manual" | null>(null);
+  const [gatewayLoaded, setGatewayLoaded] = useState(false);
+  const [gatewayError, setGatewayError] = useState<string | null>(null);
   const [minDepositAmount, setMinDepositAmount] = useState<number>(100);
   const [maxDepositAmount, setMaxDepositAmount] = useState<number>(1000);
   const [manualWhatsApp, setManualWhatsApp] = useState<string>("");
@@ -181,6 +183,7 @@ export default function SettingsPage() {
 
       // Load Payment Gateway Selection
       try {
+        setGatewayError(null);
         const gw = await getPaymentGatewaySettings();
         setGatewayInfo(gw);
         if (gw.active_gateway) {
@@ -195,8 +198,11 @@ export default function SettingsPage() {
         if (gw.manual_whatsapp_number) {
           setManualWhatsApp(gw.manual_whatsapp_number);
         }
-      } catch (err) {
+        setGatewayLoaded(true);
+      } catch (err: any) {
         console.warn("Could not load gateway settings:", err);
+        setGatewayLoaded(false);
+        setGatewayError(parseApiError(err, "Could not load active payment gateway from server. Refresh before saving."));
       }
 
       // Load Deposit Bonus Settings
@@ -516,6 +522,10 @@ export default function SettingsPage() {
 
   async function submitGatewaySettings(e: React.FormEvent) {
     e.preventDefault();
+    if (!gatewayLoaded || !activeGateway) {
+      setError("Payment gateway settings have not finished loading from the server. Please wait or refresh.");
+      return;
+    }
     setGatewaySaving(true);
     setError(null);
     setMsg(null);
@@ -529,6 +539,8 @@ export default function SettingsPage() {
         ...(bokapgApiKey ? { bokapg_api_key: bokapgApiKey } : {}),
         ...(bulkpeApiKey ? { bulkpe_api_key: bulkpeApiKey } : {}),
       });
+      setBokapgApiKey("");
+      setBulkpeApiKey("");
       setMsg(
         `Active payment gateway successfully switched to: ${
           activeGateway === "manual"
@@ -845,10 +857,23 @@ export default function SettingsPage() {
         subtitle="Choose how players add funds: Direct WhatsApp Admin Support, Cashfree PG, BokaPG (PayFromUPI), or BulkPe. Configure minimum deposit and WhatsApp contact."
       >
         <form onSubmit={submitGatewaySettings} className="space-y-6">
+          {gatewayError && (
+            <div className="rounded-xl bg-rose-500/10 border border-rose-500/30 p-3 text-rose-600 dark:text-rose-400 text-xs font-medium flex items-center justify-between gap-3">
+              <span>⚠️ {gatewayError}</span>
+              <Button type="button" size="sm" variant="outline" onClick={load}>
+                Retry
+              </Button>
+            </div>
+          )}
           <div className="space-y-2">
-            <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              Active Deposit Gateway
-            </label>
+            <div className="flex items-center justify-between">
+              <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                Active Deposit Gateway
+              </label>
+              {!gatewayLoaded && !gatewayError && (
+                <span className="text-xs text-slate-400">Loading server setting...</span>
+              )}
+            </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {/* Option 1: Manual WhatsApp Deposit */}
               <div
@@ -950,9 +975,9 @@ export default function SettingsPage() {
               <div
                 onClick={() => setActiveGateway("bokapg")}
                 className={cn(
-                  "cursor-pointer rounded-2xl border-2 p-5 transition-all duration-200 relative overflow-hidden opacity-75",
+                  "cursor-pointer rounded-2xl border-2 p-5 transition-all duration-200 relative overflow-hidden",
                   activeGateway === "bokapg"
-                    ? "border-brand-500 bg-brand-500/10 shadow-sm opacity-100"
+                    ? "border-brand-500 bg-brand-500/10 shadow-sm"
                     : "border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-850/50 hover:border-slate-300 dark:hover:border-slate-700"
                 )}
               >
@@ -1125,8 +1150,8 @@ export default function SettingsPage() {
           )}
 
           <div className="flex justify-end">
-            <Button type="submit" disabled={gatewaySaving} className="w-full sm:w-auto">
-              {gatewaySaving ? "Saving..." : "Save Active Gateway"}
+            <Button type="submit" disabled={gatewaySaving || !gatewayLoaded || !activeGateway} className="w-full sm:w-auto">
+              {gatewaySaving ? "Saving..." : !gatewayLoaded ? "Loading..." : "Save Active Gateway"}
             </Button>
           </div>
         </form>
