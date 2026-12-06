@@ -34,6 +34,8 @@ import {
   triggerInactiveNudge,
   getRealSpinProSettings,
   updateRealSpinProSettings,
+  getAndarBaharSettings,
+  updateAndarBaharSettings,
   getBettingLimitsSettings,
   updateBettingLimitsSettings,
 } from "@/lib/admin";
@@ -61,6 +63,10 @@ export default function SettingsPage() {
   // RealSpinPro Master Toggle states
   const [realspinproEnabled, setRealspinproEnabled] = useState(true);
   const [realspinproSaving, setRealspinproSaving] = useState(false);
+
+  // Andar Bahar Master Toggle states
+  const [andarBaharEnabled, setAndarBaharEnabled] = useState(false);
+  const [andarBaharSaving, setAndarBaharSaving] = useState(false);
 
   // Mass Bonus Distribution states
   const [massBonusAmount, setMassBonusAmount] = useState("50");
@@ -171,7 +177,7 @@ export default function SettingsPage() {
         console.warn("Could not load betting limits:", err);
       }
 
-      // Load RealSpinPro Settings
+      // Load RealSpinPro & Andar Bahar Settings
       try {
         const rsp = await getRealSpinProSettings();
         if (rsp && rsp.enabled !== undefined) {
@@ -179,6 +185,14 @@ export default function SettingsPage() {
         }
       } catch (err) {
         console.warn("Could not load RealSpinPro settings:", err);
+      }
+      try {
+        const ab = await getAndarBaharSettings();
+        if (ab && ab.enabled !== undefined) {
+          setAndarBaharEnabled(ab.enabled);
+        }
+      } catch (err) {
+        console.warn("Could not load Andar Bahar settings:", err);
       }
 
       // Load Payment Gateway Selection
@@ -334,6 +348,27 @@ export default function SettingsPage() {
       setError(parseApiError(err));
     } finally {
       setRealspinproSaving(false);
+    }
+  }
+
+  async function handleToggleAndarBahar(nextVal: boolean) {
+    setAndarBaharSaving(true);
+    setError(null);
+    setMsg(null);
+    try {
+      await updateAndarBaharSettings({ enabled: nextVal });
+      setAndarBaharEnabled(nextVal);
+      setMsg(
+        `Andar Bahar is now ${
+          nextVal
+            ? "ENABLED (Visible in Mobile App & WebSocket Live)"
+            : "DISABLED (Strictly Hidden on Mobile App & WebSocket Stopped)"
+        }`
+      );
+    } catch (err: any) {
+      setError(parseApiError(err));
+    } finally {
+      setAndarBaharSaving(false);
     }
   }
 
@@ -1401,6 +1436,61 @@ export default function SettingsPage() {
               className="inline-flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl bg-amber-500 hover:bg-amber-600 text-neutral-950 transition-colors shadow-sm"
             >
               Configure Margins, Multipliers & Live Rounds →
+            </a>
+          </div>
+        </div>
+      </Card>
+
+      {/* Andar Bahar Game Master Controls */}
+      <Card
+        title="🃏 Andar Bahar Live Casino Master Switch"
+        subtitle="Strictly controls mobile app visibility, floating launcher, and WebSocket global table access (Default 30% House Profit / 70% Payout)."
+      >
+        <div className="space-y-4">
+          <div className="flex items-center justify-between p-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-850/50">
+            <div>
+              <div className="flex items-center gap-2">
+                <span className="font-bold text-slate-900 dark:text-slate-100">
+                  Andar Bahar Game Status
+                </span>
+                <Badge color={andarBaharEnabled ? "emerald" : "rose"}>
+                  {andarBaharEnabled ? "LIVE ON MOBILE" : "HIDDEN / OFF"}
+                </Badge>
+                <Badge color={andarBaharEnabled ? "violet" : "slate"}>
+                  {andarBaharEnabled ? "⚡ Global Table Live" : "🔒 Strictly Hidden"}
+                </Badge>
+              </div>
+              <p className="text-xs text-slate-500 mt-1 max-w-xl">
+                When enabled, Andar Bahar is shown to logged-in mobile players in Games &amp; Floating Casino Bar. When disabled, it is strictly hidden on the mobile app.
+              </p>
+            </div>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={andarBaharEnabled}
+              disabled={andarBaharSaving}
+              onClick={() => handleToggleAndarBahar(!andarBaharEnabled)}
+              className={cn(
+                "relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none",
+                andarBaharEnabled ? "bg-purple-600" : "bg-slate-300 dark:bg-slate-700",
+                andarBaharSaving && "opacity-60 cursor-not-allowed"
+              )}
+            >
+              <span
+                className={cn(
+                  "pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-md ring-0 transition duration-200 ease-in-out",
+                  andarBaharEnabled ? "translate-x-5" : "translate-x-0"
+                )}
+              />
+            </button>
+          </div>
+
+          <div className="flex justify-end pt-2">
+            <a
+              href="/ouradminportal/andarbahar"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl bg-purple-600 hover:bg-purple-700 text-white transition-colors shadow-sm"
+            >
+              Manage House Profit (30%), Overrides &amp; Rounds →
             </a>
           </div>
         </div>

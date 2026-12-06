@@ -74,6 +74,13 @@ const PERMISSION_CONFIG = [
     desc: "Allow access to RealSpinPro live wheel game console & bets history (/realspinpro)",
     color: "rose",
   },
+  {
+    key: "show_andar_bahar",
+    icon: "🃏",
+    label: "Andar Bahar Game Access",
+    desc: "Allow access to Andar Bahar casino table console & bets history (/andarbahar)",
+    color: "purple",
+  },
 ];
 
 export default function SubAdminsPage() {
@@ -101,6 +108,7 @@ export default function SubAdminsPage() {
     show_jackpot_bids: true,
     show_jackpot: true,
     show_realspinpro: false,
+    show_andar_bahar: false,
   });
 
   const loadData = useCallback(async () => {
@@ -150,6 +158,7 @@ export default function SubAdminsPage() {
       show_jackpot_bids: sub.show_jackpot_bids ?? true,
       show_jackpot: sub.show_jackpot ?? true,
       show_realspinpro: sub.show_realspinpro ?? false,
+      show_andar_bahar: sub.show_andar_bahar ?? false,
     });
     setModalOpen(true);
   };
@@ -163,6 +172,7 @@ export default function SubAdminsPage() {
       show_jackpot_bids: value,
       show_jackpot: value,
       show_realspinpro: value,
+      show_andar_bahar: value,
     });
   };
 
@@ -193,6 +203,7 @@ export default function SubAdminsPage() {
         show_jackpot_bids: !!perms.show_jackpot_bids,
         show_jackpot: !!perms.show_jackpot,
         show_realspinpro: !!perms.show_realspinpro,
+        show_andar_bahar: !!perms.show_andar_bahar,
         // All sensitive user management & finance permissions stripped
         show_commission: false,
         show_overview: false,
@@ -382,6 +393,11 @@ export default function SubAdminsPage() {
                           {sub.show_realspinpro && (
                             <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-rose-50 text-rose-700 border border-rose-200 dark:bg-rose-950/40 dark:text-rose-300 dark:border-rose-800/40">
                               <span>🎡</span> RealSpinPro
+                            </span>
+                          )}
+                          {sub.show_andar_bahar && (
+                            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-purple-50 text-purple-700 border border-purple-200 dark:bg-purple-950/40 dark:text-purple-300 dark:border-purple-800/40">
+                              <span>🃏</span> Andar Bahar
                             </span>
                           )}
                           <span className="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold text-slate-500 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">

@@ -855,6 +855,7 @@ export interface SubAdmin {
   show_starline_bids?: boolean;
   show_jackpot_bids?: boolean;
   show_realspinpro?: boolean;
+  show_andar_bahar?: boolean;
   created_at?: string;
   updated_at?: string;
 }
@@ -885,6 +886,7 @@ export interface SubAdminPayload {
   show_starline_bids?: boolean;
   show_jackpot_bids?: boolean;
   show_realspinpro?: boolean;
+  show_andar_bahar?: boolean;
 }
 
 export async function getSubAdmins(): Promise<SubAdmin[]> {
@@ -1068,6 +1070,92 @@ export async function getRealSpinProBets(
 
 export async function getRealSpinProRounds(limit: number = 30): Promise<any[]> {
   const res = await client.get("/admin/realspinpro/rounds", { params: { limit } });
+  return res.data;
+}
+
+/* ---------------- Andar Bahar ---------------- */
+export interface AndarBaharConfig {
+  mode: "profit_driven" | "random";
+  target_margin: number;
+  player_payout_pct?: number;
+  min_win_rate_percent: number;
+  max_losing_streak_trigger: number;
+  manual_override_side?: "andar" | "bahar" | null;
+  betting_duration_sec: number;
+  card_deal_interval_ms: number;
+  inter_round_delay_sec: number;
+  min_bet_amount: number;
+  max_bet_amount: number;
+  andar_payout_multiplier: number;
+  bahar_payout_multiplier: number;
+}
+
+export interface AndarBaharSettings {
+  enabled: boolean;
+  config?: AndarBaharConfig;
+}
+
+export async function getAndarBaharSettings(): Promise<AndarBaharSettings> {
+  const res = await client.get("/admin/andar-bahar/settings");
+  return res.data;
+}
+
+export async function updateAndarBaharSettings(
+  payload: { enabled?: boolean; config?: Partial<AndarBaharConfig> } | boolean
+): Promise<any> {
+  const body = typeof payload === "boolean" ? { enabled: payload } : payload;
+  const res = await client.put("/admin/andar-bahar/settings", body);
+  return res.data;
+}
+
+export async function getAndarBaharStats(): Promise<{
+  total_wagered: number;
+  total_collected?: number;
+  total_payout: number;
+  total_profit: number;
+  total_players: number;
+  total_rounds: number;
+  house_edge_pct: number;
+  target_share_pct: number;
+  payout_budget_pct: number;
+  target_share?: number;
+  payout_budget?: number;
+  active_connections?: number;
+  redis_connected?: boolean;
+  game_enabled?: boolean;
+  current_round?: {
+    round_id: number;
+    round_number: number;
+    state: string;
+    joker_card: { rank: string; suit: string };
+    remaining_seconds: number;
+    andar_total: number;
+    bahar_total: number;
+    andar_liability: number;
+    bahar_liability: number;
+  } | null;
+}> {
+  const res = await client.get("/admin/andar-bahar/stats");
+  return res.data;
+}
+
+export async function getAndarBaharBets(
+  limitOrParams: number | any = 100,
+  roundId?: number
+): Promise<any[]> {
+  let params: any = {};
+  if (typeof limitOrParams === "number") {
+    params.limit = limitOrParams;
+    if (roundId) params.round_id = roundId;
+  } else if (limitOrParams && typeof limitOrParams === "object") {
+    params = limitOrParams;
+  }
+  const res = await client.get("/admin/andar-bahar/bets", { params });
+  return res.data;
+}
+
+export async function getAndarBaharRounds(limit: number = 30): Promise<any[]> {
+  const res = await client.get("/admin/andar-bahar/rounds", { params: { limit } });
   return res.data;
 }
 
