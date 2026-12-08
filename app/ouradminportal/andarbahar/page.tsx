@@ -48,9 +48,9 @@ const DEFAULT_CONFIG: AndarBaharConfig = {
   min_win_rate_percent: 70,
   max_losing_streak_trigger: 3,
   manual_override_side: null,
-  betting_duration_sec: 20,
-  card_deal_interval_ms: 900,
-  inter_round_delay_sec: 4,
+  betting_duration_sec: 40,
+  card_deal_interval_ms: 750,
+  inter_round_delay_sec: 5,
   min_bet_amount: 10,
   max_bet_amount: 50000,
   andar_payout_multiplier: 1.9,
@@ -506,511 +506,508 @@ export default function AndarBaharAdminPage() {
               );
             })}
           </div>
-
-          {activeTab === "bets" && (
-            <div className="flex flex-wrap items-center gap-2">
-              <div className="flex items-center bg-slate-100 dark:bg-slate-800 rounded-lg p-0.5 border border-slate-200 dark:border-slate-700 text-[10px]">
-                {(["all", "won", "lost", "pending"] as const).map((statusKey) => (
-                  <button
-                    key={statusKey}
-                    onClick={() => setBetOutcomeFilter(statusKey)}
-                    className={cn(
-                      "px-2 py-1 rounded font-bold uppercase transition-colors",
-                      betOutcomeFilter === statusKey
-                        ? "bg-purple-600 text-white shadow-xs"
-                        : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
-                    )}
-                  >
-                    {statusKey}
-                  </button>
-                ))}
-              </div>
-              <input
-                type="text"
-                placeholder="Search user/phone/side..."
-                value={searchTerm}
-                onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full sm:w-48 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 outline-none focus:border-purple-500"
-              />
-            </div>
-          )}
         </div>
 
-        {/* TAB 1: ROUNDS HISTORY */}
-        {activeTab === "rounds" && (
-          <div className="mt-3 sm:mt-4">
-            {rounds.length === 0 ? (
-              <div className="py-12 text-center text-slate-500 text-xs sm:text-sm">
-                No Andar Bahar global rounds recorded yet.
-              </div>
-            ) : (
-              <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
-                <table className="w-full text-left text-xs border-collapse min-w-[700px]">
-                  <thead>
-                    <tr className="border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 text-slate-600 dark:text-slate-400 font-semibold uppercase text-[10px] sm:text-[11px]">
-                      <th className="py-3 px-3">Round #</th>
-                      <th className="py-3 px-3">Joker</th>
-                      <th className="py-3 px-3">Winner</th>
-                      <th className="py-3 px-3">Cards</th>
-                      <th className="py-3 px-3">Andar / Bahar</th>
-                      <th className="py-3 px-3">Total Pool</th>
-                      <th className="py-3 px-3">Payout</th>
-                      <th className="py-3 px-3">House P/L</th>
-                      <th className="py-3 px-3">Status</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-                    {rounds.map((r) => (
-                      <tr
-                        key={r.id}
-                        className="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors"
-                      >
-                        <td className="py-2.5 px-3 font-mono font-bold text-slate-700 dark:text-slate-300">
-                          #{r.round_number}
-                        </td>
-                        <td className="py-2.5 px-3">
-                          <CardChip rank={r.joker_card?.rank} suit={r.joker_card?.suit} />
-                        </td>
-                        <td className="py-2.5 px-3">
-                          {r.winning_side ? (
+          {/* TAB 1: ROUNDS HISTORY */}
+          {activeTab === "rounds" && (
+            <div className="mt-3 sm:mt-4">
+              {rounds.length === 0 ? (
+                <div className="py-12 text-center text-slate-500 text-xs sm:text-sm">
+                  No Andar Bahar global rounds recorded yet.
+                </div>
+              ) : (
+                <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+                  <table className="w-full text-left text-xs border-collapse min-w-[700px]">
+                    <thead>
+                      <tr className="border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 text-slate-600 dark:text-slate-400 font-semibold uppercase text-[10px] sm:text-[11px]">
+                        <th className="py-3 px-3">Round #</th>
+                        <th className="py-3 px-3">Joker</th>
+                        <th className="py-3 px-3">Winner</th>
+                        <th className="py-3 px-3">Cards</th>
+                        <th className="py-3 px-3">Andar / Bahar</th>
+                        <th className="py-3 px-3">Total Pool</th>
+                        <th className="py-3 px-3">Payout</th>
+                        <th className="py-3 px-3">House P/L</th>
+                        <th className="py-3 px-3">Status</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+                      {rounds.map((r) => (
+                        <tr
+                          key={r.id}
+                          className="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors"
+                        >
+                          <td className="py-2.5 px-3 font-mono font-bold text-slate-700 dark:text-slate-300">
+                            #{r.round_number}
+                          </td>
+                          <td className="py-2.5 px-3">
+                            <CardChip rank={r.joker_card?.rank} suit={r.joker_card?.suit} />
+                          </td>
+                          <td className="py-2.5 px-3">
+                            {r.winning_side ? (
+                              <Badge
+                                variant={r.winning_side === "andar" ? "primary" : "danger"}
+                                className="text-[10px] font-black uppercase"
+                              >
+                                {r.winning_side.toUpperCase()}
+                              </Badge>
+                            ) : (
+                              <span className="text-amber-500 font-semibold text-[11px] animate-pulse">
+                                Live...
+                              </span>
+                            )}
+                          </td>
+                          <td className="py-2.5 px-3 text-slate-600 dark:text-slate-400">
+                            {r.dealt_cards_count ?? 0} cards
+                          </td>
+                          <td className="py-2.5 px-3 text-[11px] font-semibold">
+                            <span className="text-purple-600 dark:text-purple-400">
+                              A: ₹{Number(r.andar_total || 0).toFixed(0)}
+                            </span>{" "}
+                            /{" "}
+                            <span className="text-rose-600 dark:text-rose-400">
+                              B: ₹{Number(r.bahar_total || 0).toFixed(0)}
+                            </span>
+                          </td>
+                          <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">
+                            ₹{Number(r.total_pool || 0).toFixed(2)}
+                          </td>
+                          <td className="py-2.5 px-3 font-bold text-emerald-600 dark:text-emerald-400">
+                            ₹{Number(r.total_payout || 0).toFixed(2)}
+                          </td>
+                          <td
+                            className={cn(
+                              "py-2.5 px-3 font-black",
+                              (r.actual_profit_loss ?? 0) >= 0
+                                ? "text-purple-600 dark:text-purple-400"
+                                : "text-rose-600 dark:text-rose-400"
+                            )}
+                          >
+                            ₹{Number(r.actual_profit_loss || 0).toFixed(2)}
+                          </td>
+                          <td className="py-2.5 px-3">
                             <Badge
-                              variant={r.winning_side === "andar" ? "primary" : "danger"}
+                              variant={r.status === "completed" ? "success" : "warning"}
+                              className="text-[10px] font-bold uppercase"
+                            >
+                              {r.state || r.status}
+                            </Badge>
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* TAB 2: LIVE PLAYER BETS */}
+          {activeTab === "bets" && (
+            <div className="mt-3 sm:mt-4">
+              {filteredBets.length === 0 ? (
+                <div className="py-12 text-center text-slate-500 text-xs sm:text-sm">
+                  No Andar Bahar bets found matching filter criteria.
+                </div>
+              ) : (
+                <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+                  <table className="w-full text-left text-xs border-collapse min-w-[650px]">
+                    <thead>
+                      <tr className="border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 text-slate-600 dark:text-slate-400 font-semibold uppercase text-[10px] sm:text-[11px]">
+                        <th className="py-3 px-3">Bet ID</th>
+                        <th className="py-3 px-3">Player</th>
+                        <th className="py-3 px-3">Round #</th>
+                        <th className="py-3 px-3">Side Picked</th>
+                        <th className="py-3 px-3">Bet Amount</th>
+                        <th className="py-3 px-3">Outcome</th>
+                        <th className="py-3 px-3">Payout</th>
+                        <th className="py-3 px-3">Time</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+                      {filteredBets.map((b) => (
+                        <tr
+                          key={b.id}
+                          className="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors"
+                        >
+                          <td className="py-2.5 px-3 font-mono text-slate-500">#{b.id}</td>
+                          <td className="py-2.5 px-3 font-semibold text-slate-900 dark:text-white">
+                            {b.phone || b.username || b.user}
+                          </td>
+                          <td className="py-2.5 px-3 font-mono text-slate-500">
+                            #{b.round_number || b.round_id}
+                          </td>
+                          <td className="py-2.5 px-3">
+                            <Badge
+                              variant={
+                                b.selected_side === "andar" ? "primary" : "danger"
+                              }
                               className="text-[10px] font-black uppercase"
                             >
-                              {r.winning_side.toUpperCase()}
+                              {String(b.selected_side || "").toUpperCase()}
                             </Badge>
-                          ) : (
-                            <span className="text-amber-500 font-semibold text-[11px] animate-pulse">
-                              Live...
-                            </span>
-                          )}
-                        </td>
-                        <td className="py-2.5 px-3 text-slate-600 dark:text-slate-400">
-                          {r.dealt_cards_count ?? 0} cards
-                        </td>
-                        <td className="py-2.5 px-3 text-[11px] font-semibold">
-                          <span className="text-purple-600 dark:text-purple-400">
-                            A: ₹{Number(r.andar_total || 0).toFixed(0)}
-                          </span>{" "}
-                          /{" "}
-                          <span className="text-rose-600 dark:text-rose-400">
-                            B: ₹{Number(r.bahar_total || 0).toFixed(0)}
-                          </span>
-                        </td>
-                        <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">
-                          ₹{Number(r.total_pool || 0).toFixed(2)}
-                        </td>
-                        <td className="py-2.5 px-3 font-bold text-emerald-600 dark:text-emerald-400">
-                          ₹{Number(r.total_payout || 0).toFixed(2)}
-                        </td>
-                        <td
-                          className={cn(
-                            "py-2.5 px-3 font-black",
-                            (r.actual_profit_loss ?? 0) >= 0
-                              ? "text-purple-600 dark:text-purple-400"
-                              : "text-rose-600 dark:text-rose-400"
-                          )}
-                        >
-                          ₹{Number(r.actual_profit_loss || 0).toFixed(2)}
-                        </td>
-                        <td className="py-2.5 px-3">
-                          <Badge
-                            variant={r.status === "completed" ? "success" : "warning"}
-                            className="text-[10px] font-bold uppercase"
-                          >
-                            {r.state || r.status}
-                          </Badge>
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
-          </div>
-        )}
-
-        {/* TAB 2: LIVE PLAYER BETS */}
-        {activeTab === "bets" && (
-          <div className="mt-3 sm:mt-4">
-            {filteredBets.length === 0 ? (
-              <div className="py-12 text-center text-slate-500 text-xs sm:text-sm">
-                No Andar Bahar bets found matching filter criteria.
-              </div>
-            ) : (
-              <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
-                <table className="w-full text-left text-xs border-collapse min-w-[650px]">
-                  <thead>
-                    <tr className="border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 text-slate-600 dark:text-slate-400 font-semibold uppercase text-[10px] sm:text-[11px]">
-                      <th className="py-3 px-3">Bet ID</th>
-                      <th className="py-3 px-3">Player</th>
-                      <th className="py-3 px-3">Round #</th>
-                      <th className="py-3 px-3">Side Picked</th>
-                      <th className="py-3 px-3">Bet Amount</th>
-                      <th className="py-3 px-3">Outcome</th>
-                      <th className="py-3 px-3">Payout</th>
-                      <th className="py-3 px-3">Time</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-                    {filteredBets.map((b) => (
-                      <tr
-                        key={b.id}
-                        className="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors"
-                      >
-                        <td className="py-2.5 px-3 font-mono text-slate-500">#{b.id}</td>
-                        <td className="py-2.5 px-3 font-semibold text-slate-900 dark:text-white">
-                          {b.phone || b.username || b.user}
-                        </td>
-                        <td className="py-2.5 px-3 font-mono text-slate-500">
-                          #{b.round_number || b.round_id}
-                        </td>
-                        <td className="py-2.5 px-3">
-                          <Badge
-                            variant={
-                              b.selected_side === "andar" ? "primary" : "danger"
-                            }
-                            className="text-[10px] font-black uppercase"
-                          >
-                            {String(b.selected_side || "").toUpperCase()}
-                          </Badge>
-                        </td>
-                        <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">
-                          ₹{Number(b.amount).toFixed(2)}
-                        </td>
-                        <td className="py-2.5 px-3">
-                          {b.status === "won" ? (
-                            <Badge variant="success" className="text-[10px] font-bold">
-                              WON
-                            </Badge>
-                          ) : b.status === "lost" ? (
-                            <Badge variant="danger" className="text-[10px] font-bold">
-                              LOST
-                            </Badge>
-                          ) : (
-                            <Badge variant="warning" className="text-[10px] font-bold">
-                              PENDING
-                            </Badge>
-                          )}
-                        </td>
-                        <td className="py-2.5 px-3 font-black">
-                          {b.payout > 0 ? (
-                            <span className="text-emerald-600 dark:text-emerald-400">
-                              ₹{Number(b.payout).toFixed(2)}
-                            </span>
-                          ) : (
-                            <span className="text-slate-400">₹0.00</span>
-                          )}
-                        </td>
-                        <td className="py-2.5 px-3 text-slate-500 text-[11px] whitespace-nowrap">
-                          {b.time || "—"}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
-          </div>
-        )}
-
-        {/* TAB 3: OPERATOR MANUAL OVERRIDE */}
-        {activeTab === "manual_control" && (
-          <div className="mt-3 sm:mt-5 space-y-5 max-w-2xl">
-            <div className="p-4 rounded-xl border border-purple-500/30 bg-purple-50/50 dark:bg-purple-950/20">
-              <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <Flame className="w-4 h-4 text-purple-500" />
-                Next Round Winner Override
-              </h3>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-                Optionally force <strong>ANDAR</strong> or <strong>BAHAR</strong> as the
-                outcome when the active betting timer closes. Automatically reverts back
-                to your configured House Profit Engine ({config.target_margin}% house /{" "}
-                {playerPayoutPct}% players) after one round.
-              </p>
+                          </td>
+                          <td className="py-2.5 px-3 font-bold text-slate-900 dark:text-white">
+                            ₹{Number(b.amount).toFixed(2)}
+                          </td>
+                          <td className="py-2.5 px-3">
+                            {b.status === "won" ? (
+                              <Badge variant="success" className="text-[10px] font-bold">
+                                WON
+                              </Badge>
+                            ) : b.status === "lost" ? (
+                              <Badge variant="danger" className="text-[10px] font-bold">
+                                LOST
+                              </Badge>
+                            ) : (
+                              <Badge variant="warning" className="text-[10px] font-bold">
+                                PENDING
+                              </Badge>
+                            )}
+                          </td>
+                          <td className="py-2.5 px-3 font-black">
+                            {b.payout > 0 ? (
+                              <span className="text-emerald-600 dark:text-emerald-400">
+                                ₹{Number(b.payout).toFixed(2)}
+                              </span>
+                            ) : (
+                              <span className="text-slate-400">₹0.00</span>
+                            )}
+                          </td>
+                          <td className="py-2.5 px-3 text-slate-500 text-[11px] whitespace-nowrap">
+                            {b.time || "—"}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
             </div>
+          )}
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              {[
-                { key: null, label: "Auto (Profit Driven)", desc: `${config.target_margin}% House Profit` },
-                { key: "andar", label: "Force ANDAR", desc: `${config.andar_payout_multiplier}x Payout` },
-                { key: "bahar", label: "Force BAHAR", desc: `${config.bahar_payout_multiplier}x Payout` },
-              ].map((opt) => {
-                const isSelected = (config.manual_override_side ?? null) === opt.key;
-                return (
-                  <button
-                    key={String(opt.key)}
-                    type="button"
-                    onClick={() => {
-                      const next: AndarBaharConfig = {
-                        ...config,
-                        manual_override_side: opt.key as any,
-                      };
-                      setConfig(next);
-                      handleSaveConfig(next);
-                    }}
-                    className={cn(
-                      "p-4 rounded-xl border text-left transition-all",
-                      isSelected
-                        ? "border-purple-600 bg-purple-600/15 shadow-sm"
-                        : "border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 hover:border-purple-400"
-                    )}
-                  >
-                    <div className="font-black text-sm text-slate-900 dark:text-white">
-                      {opt.label}
-                    </div>
-                    <div className="text-xs text-slate-500 mt-1">{opt.desc}</div>
-                  </button>
-                );
-              })}
+          {/* TAB 3: OPERATOR MANUAL OVERRIDE */}
+          {activeTab === "manual_control" && (
+            <div className="mt-3 sm:mt-5 space-y-5 max-w-2xl">
+              <div className="p-4 rounded-xl border border-purple-500/30 bg-purple-50/50 dark:bg-purple-950/20">
+                <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                  <Flame className="w-4 h-4 text-purple-500" />
+                  Next Round Winner Override
+                </h3>
+                <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                  Optionally force <strong>ANDAR</strong> or <strong>BAHAR</strong> as the
+                  outcome when the active betting timer closes. Automatically reverts back
+                  to your configured House Profit Engine ({config.target_margin}% house /{" "}
+                  {playerPayoutPct}% players) after one round.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                {[
+                  { key: null, label: "Auto (Profit Driven)", desc: `${config.target_margin}% House Profit` },
+                  { key: "andar", label: "Force ANDAR", desc: `${config.andar_payout_multiplier}x Payout` },
+                  { key: "bahar", label: "Force BAHAR", desc: `${config.bahar_payout_multiplier}x Payout` },
+                ].map((opt) => {
+                  const isSelected = (config.manual_override_side ?? null) === opt.key;
+                  return (
+                    <button
+                      key={String(opt.key)}
+                      type="button"
+                      onClick={() => {
+                        const next: AndarBaharConfig = {
+                          ...config,
+                          manual_override_side: opt.key as any,
+                        };
+                        setConfig(next);
+                        handleSaveConfig(next);
+                      }}
+                      className={cn(
+                        "p-4 rounded-xl border text-left transition-all",
+                        isSelected
+                          ? "border-purple-600 bg-purple-600/15 shadow-sm"
+                          : "border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 hover:border-purple-400"
+                      )}
+                    >
+                      <div className="font-black text-sm text-slate-900 dark:text-white">
+                        {opt.label}
+                      </div>
+                      <div className="text-xs text-slate-500 mt-1">{opt.desc}</div>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
-          </div>
-        )}
+          )}
 
-        {/* TAB 4: PROFIT & PAYOUT REFERENCE */}
-        {activeTab === "reference" && (
-          <div className="mt-3 sm:mt-5 grid grid-cols-1 md:grid-cols-3 gap-3">
-            <Card className="p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
-              <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1.5">
-                📊 Default 30% / 70% Global Split
-              </h4>
-              <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                By default, the profit balancer targets <strong>30% House Profit</strong>{" "}
-                and returns <strong>70% to all players</strong> across cumulative
-                pooled wagers while keeping dealt card parity 100% authentic.
-              </p>
-            </Card>
-            <Card className="p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
-              <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1.5">
-                🔒 Strict Admin Visibility Switch
-              </h4>
-              <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                Andar Bahar only appears in the DPSara mobile app and accepts WebSocket
-                connections when the Master App switch above is toggled{" "}
-                <strong>ON</strong>.
-              </p>
-            </Card>
-            <Card className="p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
-              <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1.5">
-                💳 Atomic DPSara Wallet Sync
-              </h4>
-              <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                Every bet debits and settles directly against the shared{" "}
-                <code>users.wallet_balance</code> and <code>transactions</code> ledger
-                with idempotent duplicate protection.
-              </p>
-            </Card>
-          </div>
-        )}
+          {/* TAB 4: PROFIT & PAYOUT REFERENCE */}
+          {activeTab === "reference" && (
+            <div className="mt-3 sm:mt-5 grid grid-cols-1 md:grid-cols-3 gap-3">
+              <Card className="p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
+                <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1.5">
+                  📊 Default 30% / 70% Global Split
+                </h4>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  By default, the profit balancer targets <strong>30% House Profit</strong>{ " "}
+                  and returns <strong>70% to all players</strong> across cumulative
+                  pooled wagers while keeping dealt card parity 100% authentic.
+                </p>
+              </Card>
+              <Card className="p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
+                <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1.5">
+                  🔒 Strict Admin Visibility Switch
+                </h4>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Andar Bahar only appears in the DPSara mobile app and accepts WebSocket
+                  connections when the Master App switch above is toggled{ " "}
+                  <strong>ON</strong>.
+                </p>
+              </Card>
+              <Card className="p-4 rounded-2xl border border-slate-200 dark:border-slate-800">
+                <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1.5">
+                  💳 Atomic DPSara Wallet Sync
+                </h4>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Every bet debits and settles directly against the shared{" "}
+                  <code>users.wallet_balance</code> and <code>transactions</code> ledger
+                  with idempotent duplicate protection.
+                </p>
+              </Card>
+            </div>
+          )}
       </Card>
 
-      {/* SETTINGS MODAL */}
-      <Modal
-        open={isSettingsOpen}
-        onClose={() => setIsSettingsOpen(false)}
-        title={
-          <div className="flex items-center gap-2">
-            <Settings className="w-5 h-5 text-purple-500" />
-            <span>Andar Bahar Profit &amp; Table Controls</span>
-          </div>
-        }
-        description="Configure House Profit vs Player Payout share (default 30% / 70%), multipliers, and round timers."
-        size="lg"
-      >
-        <div className="space-y-5 pt-1">
-          {/* Operating Mode */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div
-              onClick={() =>
-                setConfig((prev) => ({ ...prev, mode: "profit_driven" }))
-              }
-              className={cn(
-                "p-4 rounded-xl border cursor-pointer transition-all",
-                config.mode === "profit_driven"
-                  ? "border-purple-500 bg-purple-500/10 shadow-sm"
-                  : "border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50"
-              )}
-            >
-              <div className="flex items-center justify-between mb-1">
-                <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
-                  <TrendingUp className="w-4 h-4 text-purple-500" />
-                  Profit Driven
-                </span>
-                <Badge variant="primary" className="text-[9px] font-bold">
-                  RECOMMENDED
-                </Badge>
+          {/* SETTINGS MODAL */}
+          <Modal
+            open={isSettingsOpen}
+            onClose={() => setIsSettingsOpen(false)}
+            title={
+              <div className="flex items-center gap-2">
+                <Settings className="w-5 h-5 text-purple-500" />
+                <span>Andar Bahar Profit &amp; Table Controls</span>
               </div>
-              <p className="text-[11px] text-slate-500">
-                Maintains configured House Profit % and distributes remaining % to active
-                players across all rounds.
-              </p>
-            </div>
-
-            <div
-              onClick={() => setConfig((prev) => ({ ...prev, mode: "random" }))}
-              className={cn(
-                "p-4 rounded-xl border cursor-pointer transition-all",
-                config.mode === "random"
-                  ? "border-blue-500 bg-blue-500/10 shadow-sm"
-                  : "border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50"
-              )}
-            >
-              <div className="flex items-center justify-between mb-1">
-                <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
-                  <Sparkles className="w-4 h-4 text-blue-500" />
-                  Fair (Pure RNG)
-                </span>
-                <Badge variant="success" className="text-[9px] font-bold">
-                  UNBIASED
-                </Badge>
-              </div>
-              <p className="text-[11px] text-slate-500">
-                Uses raw 52-card cryptographic shuffle without profit target rebalancing.
-              </p>
-            </div>
-          </div>
-
-          {/* House Profit Slider */}
-          {config.mode === "profit_driven" && (
-            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-3">
-              <div className="flex items-center justify-between">
-                <div>
-                  <label className="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
-                    <Target className="w-3.5 h-3.5 text-purple-500" />
-                    House Profit Target vs Player Payout
-                  </label>
+            }
+            description="Configure House Profit vs Player Payout share (default 30% / 70%), multipliers, and round timers."
+            size="lg"
+          >
+            <div className="space-y-5 pt-1">
+              {/* Operating Mode */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div
+                  onClick={() =>
+                    setConfig((prev) => ({ ...prev, mode: "profit_driven" }))
+                  }
+                  className={cn(
+                    "p-4 rounded-xl border cursor-pointer transition-all",
+                    config.mode === "profit_driven"
+                      ? "border-purple-500 bg-purple-500/10 shadow-sm"
+                      : "border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50"
+                  )}
+                >
+                  <div className="flex items-center justify-between mb-1">
+                    <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
+                      <TrendingUp className="w-4 h-4 text-purple-500" />
+                      Profit Driven
+                    </span>
+                    <Badge variant="primary" className="text-[9px] font-bold">
+                      RECOMMENDED
+                    </Badge>
+                  </div>
                   <p className="text-[11px] text-slate-500">
-                    Default: 30% House Profit / 70% Distributed to Players
+                    Maintains configured House Profit % and distributes remaining % to active
+                    players across all rounds.
                   </p>
                 </div>
-                <div className="text-right">
-                  <span className="text-lg font-black text-purple-600 dark:text-purple-400">
-                    {config.target_margin}% Profit
-                  </span>
-                  <div className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">
-                    {playerPayoutPct}% To Players
+
+                <div
+                  onClick={() => setConfig((prev) => ({ ...prev, mode: "random" }))}
+                  className={cn(
+                    "p-4 rounded-xl border cursor-pointer transition-all",
+                    config.mode === "random"
+                      ? "border-blue-500 bg-blue-500/10 shadow-sm"
+                      : "border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50"
+                  )}
+                >
+                  <div className="flex items-center justify-between mb-1">
+                    <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
+                      <Sparkles className="w-4 h-4 text-blue-500" />
+                      Fair (Pure RNG)
+                    </span>
+                    <Badge variant="success" className="text-[9px] font-bold">
+                      UNBIASED
+                    </Badge>
+                  </div>
+                  <p className="text-[11px] text-slate-500">
+                    Uses raw 52-card cryptographic shuffle without profit target rebalancing.
+                  </p>
+                </div>
+              </div>
+
+              {/* House Profit Slider */}
+              {config.mode === "profit_driven" && (
+                <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-3">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <label className="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
+                        <Target className="w-3.5 h-3.5 text-purple-500" />
+                        House Profit Target vs Player Payout
+                      </label>
+                      <p className="text-[11px] text-slate-500">
+                        Default: 30% House Profit / 70% Distributed to Players
+                      </p>
+                    </div>
+                    <div className="text-right">
+                      <span className="text-lg font-black text-purple-600 dark:text-purple-400">
+                        {config.target_margin}% Profit
+                      </span>
+                      <div className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">
+                        {playerPayoutPct}% To Players
+                      </div>
+                    </div>
+                  </div>
+
+                  <input
+                    type="range"
+                    min="0"
+                    max="60"
+                    value={config.target_margin}
+                    onChange={(e) =>
+                      setConfig((prev) => ({
+                        ...prev,
+                        target_margin: Number(e.target.value),
+                      }))
+                    }
+                    className="w-full accent-purple-600 cursor-pointer h-2 bg-slate-200 dark:bg-slate-700 rounded-lg"
+                  />
+
+                  <div className="flex flex-wrap gap-1.5 pt-1">
+                    <span className="text-[10px] text-slate-500 font-semibold self-center mr-1">
+                      Presets:
+                    </span>
+                    {[15, 20, 25, 30, 35, 40].map((preset) => (
+                      <button
+                        key={preset}
+                        type="button"
+                        onClick={() =>
+                          setConfig((prev) => ({ ...prev, target_margin: preset }))
+                        }
+                        className={cn(
+                          "px-2.5 py-0.5 rounded-md text-[11px] font-bold transition-all",
+                          config.target_margin === preset
+                            ? "bg-purple-600 text-white"
+                            : "bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
+                        )}
+                      >
+                        {preset}% {preset === 30 ? "★ Default" : ""}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Round Timer & Pacing Controls */}
+              <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <div className="text-xs font-bold text-slate-900 dark:text-white">
+                      Round Timer &amp; Pacing
+                    </div>
+                    <p className="text-[11px] text-slate-500">
+                      1-Min Round = 40s Betting (cuts off at 5s) + 20s Dealing &amp; Result
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setConfig((prev) => ({
+                        ...prev,
+                        betting_duration_sec: 40,
+                        card_deal_interval_ms: 750,
+                        inter_round_delay_sec: 5,
+                      }))
+                    }
+                    className="px-2.5 py-1 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-[11px] font-bold transition-colors"
+                  >
+                    1-Min Round (40s)
+                  </button>
+                </div>
+                <div className="grid grid-cols-3 gap-2.5">
+                  <div>
+                    <label className="block text-[10px] font-bold text-slate-500 mb-1">
+                      Betting (sec)
+                    </label>
+                    <input
+                      type="number"
+                      min={10}
+                      max={180}
+                      value={config.betting_duration_sec}
+                      onChange={(e) =>
+                        setConfig((prev) => ({
+                          ...prev,
+                          betting_duration_sec: Number(e.target.value) || 40,
+                        }))
+                      }
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[10px] font-bold text-slate-500 mb-1">
+                      Deal Pace (ms)
+                    </label>
+                    <input
+                      type="number"
+                      min={200}
+                      max={3000}
+                      step={50}
+                      value={config.card_deal_interval_ms}
+                      onChange={(e) =>
+                        setConfig((prev) => ({
+                          ...prev,
+                          card_deal_interval_ms: Number(e.target.value) || 750,
+                        }))
+                      }
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold text-slate-900 dark:text-white"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-[10px] font-bold text-slate-500 mb-1">
+                      Wait Delay (sec)
+                    </label>
+                    <input
+                      type="number"
+                      min={2}
+                      max={30}
+                      value={config.inter_round_delay_sec}
+                      onChange={(e) =>
+                        setConfig((prev) => ({
+                          ...prev,
+                          inter_round_delay_sec: Number(e.target.value) || 5,
+                        }))
+                      }
+                      className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold text-slate-900 dark:text-white"
+                    />
                   </div>
                 </div>
               </div>
 
-              <input
-                type="range"
-                min="0"
-                max="60"
-                value={config.target_margin}
-                onChange={(e) =>
-                  setConfig((prev) => ({
-                    ...prev,
-                    target_margin: Number(e.target.value),
-                  }))
-                }
-                className="w-full accent-purple-600 cursor-pointer h-2 bg-slate-200 dark:bg-slate-700 rounded-lg"
-              />
-
-              <div className="flex flex-wrap gap-1.5 pt-1">
-                <span className="text-[10px] text-slate-500 font-semibold self-center mr-1">
-                  Presets:
-                </span>
-                {[15, 20, 25, 30, 35, 40].map((preset) => (
-                  <button
-                    key={preset}
-                    type="button"
-                    onClick={() =>
-                      setConfig((prev) => ({ ...prev, target_margin: preset }))
-                    }
-                    className={cn(
-                      "px-2.5 py-0.5 rounded-md text-[11px] font-bold transition-all",
-                      config.target_margin === preset
-                        ? "bg-purple-600 text-white"
-                        : "bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300"
-                    )}
-                  >
-                    {preset}% {preset === 30 ? "★ Default" : ""}
-                  </button>
-                ))}
+              <div className="flex justify-end gap-2 pt-2 border-t border-slate-200 dark:border-slate-800">
+                <Button
+                  variant="outline"
+                  onClick={() => setIsSettingsOpen(false)}
+                  disabled={savingConfig}
+                >
+                  Cancel
+                </Button>
+                <Button
+                  onClick={() => handleSaveConfig()}
+                  loading={savingConfig}
+                  className="bg-purple-600 hover:bg-purple-700 text-white gap-1.5 font-bold"
+                >
+                  <Save className="w-4 h-4" />
+                  Save Controls
+                </Button>
               </div>
             </div>
-          )}
-
-          {/* Multipliers & Timers */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            <div>
-              <label className="text-[11px] font-bold text-slate-500 block mb-1">
-                Betting Duration (sec)
-              </label>
-              <input
-                type="number"
-                min={5}
-                max={120}
-                value={config.betting_duration_sec}
-                onChange={(e) =>
-                  setConfig((prev) => ({
-                    ...prev,
-                    betting_duration_sec: Number(e.target.value) || 20,
-                  }))
-                }
-                className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-bold"
-              />
-            </div>
-            <div>
-              <label className="text-[11px] font-bold text-slate-500 block mb-1">
-                Andar Multiplier (x)
-              </label>
-              <input
-                type="number"
-                step="0.05"
-                min={1.1}
-                max={5}
-                value={config.andar_payout_multiplier}
-                onChange={(e) =>
-                  setConfig((prev) => ({
-                    ...prev,
-                    andar_payout_multiplier: Number(e.target.value) || 1.9,
-                  }))
-                }
-                className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-bold"
-              />
-            </div>
-            <div>
-              <label className="text-[11px] font-bold text-slate-500 block mb-1">
-                Bahar Multiplier (x)
-              </label>
-              <input
-                type="number"
-                step="0.05"
-                min={1.1}
-                max={5}
-                value={config.bahar_payout_multiplier}
-                onChange={(e) =>
-                  setConfig((prev) => ({
-                    ...prev,
-                    bahar_payout_multiplier: Number(e.target.value) || 2.0,
-                  }))
-                }
-                className="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-bold"
-              />
-            </div>
-          </div>
-
-          <div className="flex justify-end gap-2 pt-2 border-t border-slate-200 dark:border-slate-800">
-            <Button
-              variant="outline"
-              onClick={() => setIsSettingsOpen(false)}
-              disabled={savingConfig}
-            >
-              Cancel
-            </Button>
-            <Button
-              onClick={() => handleSaveConfig()}
-              loading={savingConfig}
-              className="bg-purple-600 hover:bg-purple-700 text-white gap-1.5 font-bold"
-            >
-              <Save className="w-4 h-4" />
-              Save Controls
-            </Button>
-          </div>
+          </Modal>
         </div>
-      </Modal>
-    </div>
-  );
-}
+      );
+    }

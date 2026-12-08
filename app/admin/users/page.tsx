@@ -139,7 +139,12 @@ export default function UsersPage() {
   async function handleToggle(user: any) {
     try {
       const res = await toggleUserActive(user.id);
-      toast.success(`User ${res.is_active ? "enabled" : "disabled"}`);
+      toast.success(
+        `User ${res.is_active ? "activated" : "deactivated"} successfully`
+      );
+      setSelected((prev: any) =>
+        prev && prev.id === user.id ? { ...prev, is_active: res.is_active } : prev
+      );
       load();
     } catch (e: any) {
       toast.error(parseApiError(e, "Failed to toggle user status"));
@@ -324,7 +329,7 @@ export default function UsersPage() {
                     header: "Status",
                     render: (u) => (
                       <Badge color={u.is_active ? "emerald" : "red"}>
-                        {u.is_active ? "Active" : "Inactive"}
+                        {u.is_active ? "Active" : "Deactivated"}
                       </Badge>
                     ),
                   },
@@ -333,7 +338,19 @@ export default function UsersPage() {
                     header: "Actions",
                     className: "text-right",
                     render: (u) => (
-                      <Button size="sm" variant="outline" onClick={() => openDetail(u)}>View Profile</Button>
+                      <div className="inline-flex items-center justify-end gap-2">
+                        <Button
+                          size="sm"
+                          variant={u.is_active ? "danger" : "success"}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleToggle(u);
+                          }}
+                        >
+                          {u.is_active ? "Deactivate" : "Activate"}
+                        </Button>
+                        <Button size="sm" variant="outline" onClick={() => openDetail(u)}>View Profile</Button>
+                      </div>
                     ),
                   },
                 ]}
@@ -721,10 +738,10 @@ export default function UsersPage() {
                       <div className="flex items-center justify-between">
                         <div>
                           <p className="text-sm font-medium text-slate-700">Active Status</p>
-                          <p className="text-xs text-slate-400">Prevent this user from logging in or placing bets.</p>
+                          <p className="text-xs text-slate-400">Deactivated users can still log in, but cannot place bids, deposit, withdraw, or perform transactions.</p>
                         </div>
                         <Button variant={selected.is_active ? "danger" : "success"} onClick={() => handleToggle(selected)}>
-                          {selected.is_active ? "Disable Account" : "Enable Account"}
+                          {selected.is_active ? "Deactivate User" : "Activate User"}
                         </Button>
                       </div>
                     </Card>
