@@ -28,6 +28,7 @@ export interface SubAdminPermissions {
   show_jackpot_bids: boolean;
   show_realspinpro: boolean;
   show_andar_bahar: boolean;
+  show_funtarget: boolean;
   [key: string]: boolean;
 }
 
@@ -39,6 +40,7 @@ const DEFAULT_PERMISSIONS: SubAdminPermissions = {
   show_jackpot: true,
   show_realspinpro: false,
   show_andar_bahar: false,
+  show_funtarget: false,
   can_add_result: false,
   can_update_result: false,
   can_delete_result: false,
@@ -117,6 +119,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         show_bids: payload.show_bids ?? false,
         show_realspinpro: payload.show_realspinpro ?? false,
         show_andar_bahar: payload.show_andar_bahar ?? false,
+        show_funtarget: payload.show_funtarget ?? false,
       };
       setPermissions(parsedPerms);
     } else {
@@ -145,6 +148,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         show_jackpot_bids: true,
         show_realspinpro: true,
         show_andar_bahar: true,
+        show_funtarget: true,
       });
     }
   };

@@ -36,6 +36,8 @@ import {
   updateRealSpinProSettings,
   getAndarBaharSettings,
   updateAndarBaharSettings,
+  getFunTargetSettings,
+  updateFunTargetSettings,
   getBettingLimitsSettings,
   updateBettingLimitsSettings,
 } from "@/lib/admin";
@@ -67,6 +69,10 @@ export default function SettingsPage() {
   // Andar Bahar Master Toggle states
   const [andarBaharEnabled, setAndarBaharEnabled] = useState(false);
   const [andarBaharSaving, setAndarBaharSaving] = useState(false);
+
+  // Fun Target Master Toggle states
+  const [funTargetEnabled, setFunTargetEnabled] = useState(true);
+  const [funTargetSaving, setFunTargetSaving] = useState(false);
 
   // Mass Bonus Distribution states
   const [massBonusAmount, setMassBonusAmount] = useState("50");
@@ -193,6 +199,14 @@ export default function SettingsPage() {
         }
       } catch (err) {
         console.warn("Could not load Andar Bahar settings:", err);
+      }
+      try {
+        const ft = await getFunTargetSettings();
+        if (ft && ft.enabled !== undefined) {
+          setFunTargetEnabled(ft.enabled);
+        }
+      } catch (err) {
+        console.warn("Could not load Fun Target settings:", err);
       }
 
       // Load Payment Gateway Selection
@@ -369,6 +383,27 @@ export default function SettingsPage() {
       setError(parseApiError(err));
     } finally {
       setAndarBaharSaving(false);
+    }
+  }
+
+  async function handleToggleFunTarget(nextVal: boolean) {
+    setFunTargetSaving(true);
+    setError(null);
+    setMsg(null);
+    try {
+      await updateFunTargetSettings({ enabled: nextVal });
+      setFunTargetEnabled(nextVal);
+      setMsg(
+        `Fun Target is now ${
+          nextVal
+            ? "ENABLED (Visible in Mobile App & 70/30 Engine Live)"
+            : "DISABLED (Hidden on Mobile App & WebSocket Stopped)"
+        }`
+      );
+    } catch (err: any) {
+      setError(parseApiError(err));
+    } finally {
+      setFunTargetSaving(false);
     }
   }
 
@@ -1491,6 +1526,61 @@ export default function SettingsPage() {
               className="inline-flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl bg-purple-600 hover:bg-purple-700 text-white transition-colors shadow-sm"
             >
               Manage House Profit (30%), Overrides &amp; Rounds →
+            </a>
+          </div>
+        </div>
+      </Card>
+
+      {/* Fun Target Game Master Controls */}
+      <Card
+        title="🎯 Fun Target 70/30 Game Master Switch"
+        subtitle="Controls mobile app Fun Target cabinet visibility, floating launcher, and WebSocket 60s engine (Default 30% House Profit / 70% Payout)."
+      >
+        <div className="space-y-4">
+          <div className="flex items-center justify-between p-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-850/50">
+            <div>
+              <div className="flex items-center gap-2">
+                <span className="font-bold text-slate-900 dark:text-slate-100">
+                  Fun Target Game Status
+                </span>
+                <Badge color={funTargetEnabled ? "emerald" : "rose"}>
+                  {funTargetEnabled ? "LIVE ON MOBILE" : "HIDDEN / OFF"}
+                </Badge>
+                <Badge color={funTargetEnabled ? "amber" : "slate"}>
+                  {funTargetEnabled ? "⚡ 70/30 WebSocket Live" : "🔌 WebSocket Stopped"}
+                </Badge>
+              </div>
+              <p className="text-xs text-slate-500 mt-1 max-w-xl">
+                When enabled, Fun Target appears in Games &amp; Floating Bar on the mobile app. Disabling immediately hides the launcher and closes active Fun Target sockets.
+              </p>
+            </div>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={funTargetEnabled}
+              disabled={funTargetSaving}
+              onClick={() => handleToggleFunTarget(!funTargetEnabled)}
+              className={cn(
+                "relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none",
+                funTargetEnabled ? "bg-amber-500" : "bg-slate-300 dark:bg-slate-700",
+                funTargetSaving && "opacity-60 cursor-not-allowed"
+              )}
+            >
+              <span
+                className={cn(
+                  "pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-md ring-0 transition duration-200 ease-in-out",
+                  funTargetEnabled ? "translate-x-5" : "translate-x-0"
+                )}
+              />
+            </button>
+          </div>
+
+          <div className="flex justify-end pt-2">
+            <a
+              href="/ouradminportal/funtarget"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-bold rounded-xl bg-amber-500 hover:bg-amber-600 text-neutral-950 transition-colors shadow-sm"
+            >
+              Configure 70/30 Margins, Double Bonus &amp; Live Rounds →
             </a>
           </div>
         </div>

@@ -81,6 +81,13 @@ const PERMISSION_CONFIG = [
     desc: "Allow access to Andar Bahar casino table console & bets history (/andarbahar)",
     color: "purple",
   },
+  {
+    key: "show_funtarget",
+    icon: "🎯",
+    label: "Fun Target Game Access",
+    desc: "Allow access to Fun Target 70/30 console & bets history (/funtarget)",
+    color: "amber",
+  },
 ];
 
 export default function SubAdminsPage() {

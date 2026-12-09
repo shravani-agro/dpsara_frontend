@@ -856,6 +856,7 @@ export interface SubAdmin {
   show_jackpot_bids?: boolean;
   show_realspinpro?: boolean;
   show_andar_bahar?: boolean;
+  show_funtarget?: boolean;
   created_at?: string;
   updated_at?: string;
 }
@@ -887,6 +888,7 @@ export interface SubAdminPayload {
   show_jackpot_bids?: boolean;
   show_realspinpro?: boolean;
   show_andar_bahar?: boolean;
+  show_funtarget?: boolean;
 }
 
 export async function getSubAdmins(): Promise<SubAdmin[]> {
@@ -1192,11 +1194,19 @@ export async function updateFunTargetSettings(
 
 export async function getFunTargetStats(): Promise<{
   total_wagered: number;
+  total_collected?: number;
+  target_share?: number;
+  payout_budget?: number;
   total_payout: number;
   total_profit: number;
   total_players: number;
   total_rounds: number;
   house_edge_pct: number;
+  target_share_pct?: number;
+  payout_budget_pct?: number;
+  active_connections?: number;
+  redis_connected?: boolean;
+  game_enabled?: boolean;
 }> {
   const res = await client.get("/admin/funtarget/stats");
   return res.data;
