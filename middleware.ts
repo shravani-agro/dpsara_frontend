@@ -4,24 +4,25 @@ import type { NextRequest } from 'next/server';
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  // Block/redirect legacy /admin and /login paths to protect admin portal secrecy
+  // Block/redirect legacy /admin, /login, and /ouradminportal paths (admin moved to sultanadmin.site)
   if (
     pathname === '/admin' ||
     pathname.startsWith('/admin/') ||
     pathname === '/login' ||
-    pathname.startsWith('/login/')
+    pathname.startsWith('/login/') ||
+    pathname === '/ouradminportal' ||
+    pathname.startsWith('/ouradminportal/')
   ) {
     return NextResponse.redirect(new URL('/', request.url));
   }
 
-  // Skip API routes, static files (images, css, js, xml, txt), next internals, and ouradminportal
+  // Skip API routes, static files (images, css, js, xml, txt), and next internals
   if (
     pathname.startsWith('/api') ||
     pathname.startsWith('/_next') ||
     pathname.match(/\.(css|js|png|jpg|jpeg|svg|gif|ico|webp|xml|txt)$/) ||
     pathname === '/robots.txt' ||
-    pathname === '/sitemap.xml' ||
-    pathname.startsWith('/ouradminportal')
+    pathname === '/sitemap.xml'
   ) {
     return NextResponse.next();
   }
