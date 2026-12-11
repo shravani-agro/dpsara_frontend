@@ -975,6 +975,300 @@
           </div>
         </div>
       </section>
+      <section id="app-theme-preview" style="padding-top: 48px;">
+        <style>
+          .dp-app-wrap {
+            background: var(--surface-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 36px 32px;
+            box-shadow: 0 14px 40px rgba(27, 19, 10, 0.06);
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            align-items: center;
+            gap: 36px;
+            overflow: hidden;
+            position: relative;
+          }
+          .dp-app-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            height: 36px;
+            padding: 0 16px;
+            border-radius: 999px;
+            background: linear-gradient(180deg, var(--grad-gold-top), var(--grad-gold-bottom));
+            color: #16100E;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            box-shadow: 0 6px 16px rgba(120, 82, 13, 0.25);
+            margin-bottom: 14px;
+          }
+          .dp-app-title {
+            margin: 0 0 12px;
+            font-size: clamp(24px, 3.2vw, 36px);
+            line-height: 1.18;
+            font-weight: 800;
+            color: var(--black-color);
+          }
+          .dp-app-title span {
+            color: var(--gold-dark);
+          }
+          .dp-app-desc {
+            margin: 0 0 20px;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--dark-color);
+            max-width: 520px;
+          }
+          .dp-theme-controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 22px;
+          }
+          .dp-theme-tabs {
+            display: inline-flex;
+            padding: 4px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            background: var(--body-bg);
+            gap: 4px;
+          }
+          .dp-theme-btn {
+            border: 0;
+            background: transparent;
+            color: var(--dark-color);
+            font-size: 13px;
+            font-weight: 700;
+            padding: 8px 14px;
+            border-radius: 9px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+          }
+          .dp-theme-btn.is-active {
+            background: linear-gradient(180deg, var(--grad-gold-top), var(--grad-gold-bottom));
+            color: #16100E;
+            box-shadow: 0 4px 12px rgba(224, 130, 10, 0.28);
+          }
+          .dp-auto-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background: var(--body-bg);
+            color: var(--dark-color);
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+          }
+          .dp-auto-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 999px;
+            background: #22C55E;
+            box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+          }
+          .dp-auto-badge.is-paused .dp-auto-dot {
+            background: #F59E0B;
+            box-shadow: none;
+          }
+          .dp-app-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            height: 44px;
+            padding: 0 22px;
+            border-radius: 12px;
+            background: linear-gradient(180deg, var(--grad-gold-top), var(--grad-gold-bottom));
+            color: #16100E !important;
+            font-size: 14px;
+            font-weight: 800;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(224, 130, 10, 0.28);
+            transition: transform 0.2s ease, filter 0.2s ease;
+          }
+          .dp-app-cta:hover { transform: translateY(-1px); filter: brightness(1.04); }
+          .dp-phone-stage {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+          }
+          .dp-phone-frame {
+            position: relative;
+            width: 248px;
+            padding: 9px;
+            border-radius: 38px;
+            background: linear-gradient(160deg, #2b211b, #120d0a);
+            border: 2.5px solid rgba(249, 177, 43, 0.65);
+            box-shadow: 0 24px 55px rgba(22, 16, 14, 0.26);
+          }
+          .dp-phone-screen {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 9 / 19.5;
+            border-radius: 29px;
+            overflow: hidden;
+            background: #120E0C;
+          }
+          .dp-phone-badge {
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            background: rgba(18, 14, 12, 0.8);
+            color: #F9B12B;
+            border: 1px solid rgba(249, 177, 43, 0.45);
+            border-radius: 999px;
+            padding: 4px 12px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            white-space: nowrap;
+            backdrop-filter: blur(8px);
+          }
+          .dp-phone-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            transition: opacity 0.65s ease, transform 0.65s ease;
+          }
+          .dp-phone-img.is-hidden {
+            opacity: 0;
+            transform: scale(1.03);
+            pointer-events: none;
+          }
+          .dp-phone-img.is-visible {
+            opacity: 1;
+            transform: scale(1);
+          }
+          .dp-phone-caption {
+            margin-top: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--dark-color);
+          }
+          .dp-phone-caption strong { color: var(--gold-dark); }
+          @media (max-width: 900px) {
+            .dp-app-wrap {
+              grid-template-columns: 1fr;
+              padding: 24px 18px;
+              gap: 24px;
+              text-align: center;
+            }
+            .dp-app-desc { margin-left: auto; margin-right: auto; }
+            .dp-theme-controls { justify-content: center; }
+            .dp-phone-frame { width: 224px; }
+          }
+        </style>
+        <div class="container mx-auto px-4">
+          <div class="dp-app-wrap">
+            <div>
+              <span class="dp-app-pill">Dual-Theme Mobile Experience</span>
+              <h2 class="dp-app-title">Switch Between <span>Dark &amp; Light Mode</span> Anytime</h2>
+              <p class="dp-app-desc">
+                The DPSara777 Android app adapts effortlessly to your eyes. Enjoy crisp daylight mode or rich obsidian dark mode with instant market updates, fast UPI wallet, and live mini-games.
+              </p>
+              <div class="dp-theme-controls">
+                <div class="dp-theme-tabs" role="group" aria-label="DPSara777 App Theme Preview">
+                  <button type="button" class="dp-theme-btn is-active" data-dp-theme="dark">&#127769; Dark Theme</button>
+                  <button type="button" class="dp-theme-btn" data-dp-theme="light">&#9728;&#65039; Light Theme</button>
+                </div>
+                <button type="button" class="dp-auto-badge" id="dp-auto-toggle">
+                  <span class="dp-auto-dot" aria-hidden="true"></span>
+                  <span id="dp-auto-label">Auto-Switching</span>
+                </button>
+              </div>
+              <a class="dp-app-cta" href="https://github.com/shravani-agro/dpsara_frontend/releases/latest/download/dpsara.apk" target="_blank" rel="noopener noreferrer">
+                Download DPSara777 App
+              </a>
+            </div>
+            <div class="dp-phone-stage" id="dp-phone-stage">
+              <div class="dp-phone-frame">
+                <div class="dp-phone-screen">
+                  <span class="dp-phone-badge" id="dp-screen-badge">Dark Mode</span>
+                  <img id="dp-img-dark" src="/images/app-dark-theme.jpeg" alt="DPSara777 App Dark Theme Preview" class="dp-phone-img is-visible" loading="lazy">
+                  <img id="dp-img-light" src="/images/app-light-theme.jpeg" alt="DPSara777 App Light Theme Preview" class="dp-phone-img is-hidden" loading="lazy">
+                </div>
+              </div>
+              <div class="dp-phone-caption">Previewing: <strong id="dp-caption-mode">Dark Mode</strong></div>
+            </div>
+          </div>
+        </div>
+        <script>
+          (function () {
+            var mode = 'dark';
+            var paused = false;
+            var darkImg = document.getElementById('dp-img-dark');
+            var lightImg = document.getElementById('dp-img-light');
+            var badge = document.getElementById('dp-screen-badge');
+            var caption = document.getElementById('dp-caption-mode');
+            var autoBtn = document.getElementById('dp-auto-toggle');
+            var autoLbl = document.getElementById('dp-auto-label');
+            var stage = document.getElementById('dp-phone-stage');
+            var btns = document.querySelectorAll('[data-dp-theme]');
+
+            function applyMode(next) {
+              mode = next === 'light' ? 'light' : 'dark';
+              var isDark = mode === 'dark';
+              if (darkImg) {
+                darkImg.className = 'dp-phone-img ' + (isDark ? 'is-visible' : 'is-hidden');
+              }
+              if (lightImg) {
+                lightImg.className = 'dp-phone-img ' + (isDark ? 'is-hidden' : 'is-visible');
+              }
+              if (badge) badge.textContent = isDark ? 'Dark Mode' : 'Light Mode';
+              if (caption) caption.textContent = isDark ? 'Dark Mode' : 'Light Mode';
+              for (var i = 0; i < btns.length; i++) {
+                var active = btns[i].getAttribute('data-dp-theme') === mode;
+                btns[i].classList.toggle('is-active', active);
+              }
+            }
+
+            function setPaused(val) {
+              paused = !!val;
+              if (autoBtn) autoBtn.classList.toggle('is-paused', paused);
+              if (autoLbl) autoLbl.textContent = paused ? 'Paused (Tap to Resume)' : 'Auto-Switching';
+            }
+
+            for (var i = 0; i < btns.length; i++) {
+              btns[i].addEventListener('click', function () {
+                applyMode(this.getAttribute('data-dp-theme'));
+                setPaused(true);
+              });
+            }
+
+            if (autoBtn) {
+              autoBtn.addEventListener('click', function () {
+                setPaused(!paused);
+              });
+            }
+
+            if (stage) {
+              stage.addEventListener('mouseenter', function () { setPaused(true); });
+              stage.addEventListener('mouseleave', function () { setPaused(false); });
+            }
+
+            var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!reducedMotion) {
+              setInterval(function () {
+                if (!paused) {
+                  applyMode(mode === 'dark' ? 'light' : 'dark');
+                }
+              }, 3500);
+            }
+          })();
+        </script>
+      </section>
       <section class="pt-[56px] max-lg:pt-12">
         <div class="container mx-auto px-4">
           <h2 class="sr-only">Game Rates</h2>
