@@ -1266,6 +1266,25 @@
                 }
               }, 3500);
             }
+
+            // Track APK download button clicks non-blockingly for admin analytics
+            document.addEventListener('click', function (ev) {
+              var anchor = ev.target && ev.target.closest ? ev.target.closest('a[href$="dpsara.apk"]') : null;
+              if (!anchor) return;
+              try {
+                var body = JSON.stringify({ brand: 'dpsara', source: 'website', platform: 'android' });
+                if (navigator.sendBeacon) {
+                  navigator.sendBeacon('/api/mobile/track-download', new Blob([body], { type: 'application/json' }));
+                } else if (window.fetch) {
+                  fetch('/api/mobile/track-download', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: body,
+                    keepalive: true,
+                  }).catch(function () {});
+                }
+              } catch (_) {}
+            });
           })();
         </script>
       </section>
