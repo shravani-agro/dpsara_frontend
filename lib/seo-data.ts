@@ -650,5 +650,803 @@ Results show on the same card. If you win, send a withdrawal request and check t
 
 Play with a fixed budget. Matka is a game of chance and a loss is always possible.
     `
+  },
+  "matka-booking": {
+    title: "Matka Booking | Book Matka Numbers Online Safely | DPSara777",
+    description:
+      "Matka booking in simple steps. Learn how to book a number for Kalyan, Milan and Main Bazar, what the cut-off time means, and how to read your bid slip.",
+    h1: "Matka Booking - Step by Step Guide",
+    keywords: [
+      "matka booking",
+      "matka booking online",
+      "book matka number",
+      "matka booking dpsara777",
+      "satta matka booking"
+    ],
+    faqs: [
+      {
+        question: "What is Matka booking?",
+        answer: "Matka booking means placing a bid on a number for a market before that market closes. You pick the market, the game type and the number, then send the bid."
+      },
+      {
+        question: "Can I book a number after the open time?",
+        answer: "No. A bid closes at the market cut-off time. The bid page stops accepting numbers after that time, so open the page early."
+      },
+      {
+        question: "Where can I see my booked numbers?",
+        answer: "Your bid history shows every booked number with the market, game type, amount and status. Open it from the account menu."
+      }
+    ],
+    content: `
+**Matka booking** is the step where you choose a number and send it for a market. This page explains the flow on DPSara777 so your first booking is clear.
+
+### 1. Pick the market
+The market card shows the open time and the close time. Pick a market that is still open. Kalyan, Milan, Rajdhani, Main Bazar and Time Bazar each have their own timings.
+
+### 2. Pick the game type
+Single digit, Jodi, single pana, double pana, triple pana, half sangam and full sangam. Each type has a fixed rate. Check the rate table before you book.
+
+### 3. Enter the number and the amount
+Type the number exactly as the game needs it. A Jodi has two digits. A pana has three digits. Then enter a small amount and check the summary once more.
+
+### 4. Send the bid
+Tap to confirm before the cut-off. The wallet balance must cover the bid. The bid then appears in your history with a status.
+
+### 5. Check the result
+When the market declares, your booked number is compared with the result. A win is added to your wallet, and you can send a withdrawal request.
+
+Book only what you can afford to lose. Matka is a game of chance.
+    `
+  },
+  "matka-booking-app": {
+    title: "Matka Booking App | Book Matka Numbers on Android | DPSara777",
+    description:
+      "Use the DPSara777 Matka booking app to book numbers, check live results and track your bids on Android. Free APK, fast result alerts and a clear wallet.",
+    h1: "Matka Booking App for Android",
+    keywords: [
+      "matka booking app",
+      "matka booking app download",
+      "matka app booking",
+      "book matka on app",
+      "dpsara777 matka booking app"
+    ],
+    faqs: [
+      {
+        question: "How do I get the Matka booking app?",
+        answer: "Tap the download button on the DPSara777 home page. The APK file installs in a few seconds, and your website login works in the app too."
+      },
+      {
+        question: "Does the app show my booked numbers?",
+        answer: "Yes. The bid history tab lists every booked number with the market, game type, amount and result status."
+      },
+      {
+        question: "Do I need to log in again and again?",
+        answer: "No. The app keeps you signed in until you log out, and it asks for your MPIN again when you open the wallet."
+      }
+    ],
+    content: `
+A **Matka booking app** should make three things easy: book a number fast, show the result on time, and keep the wallet in view. The DPSara777 app does these three jobs.
+
+### Why use the app for booking
+- The market card shows the time left before the cut-off.
+- The number pad is made for quick entry, with no small buttons.
+- The confirmation screen shows the market, type, number and amount before you send.
+- A result alert comes to your phone when the market declares.
+
+### Booking inside the app
+1. Open the app and tap the market.
+2. Pick the game type and enter the number.
+3. Enter the amount and check the summary.
+4. Confirm before the cut-off time.
+5. Open bid history to see the status.
+
+### Install safely
+Use the official download link on this site. Do not install an APK that a stranger sends in a chat. Turn off the browser install permission after the app is installed.
+
+Set a daily budget inside the app before you start. Stop when the budget is used.
+    `
+  },
+  "matka-play": {
+    title: "Matka Play | Play Matka Online with Live Results | DPSara777",
+    description:
+      "Matka play online with clear rules and live results. Learn the game types, market timings and safe play habits before you place your first bid on DPSara777.",
+    h1: "Matka Play - Learn, Then Play",
+    keywords: [
+      "matka play",
+      "play matka online",
+      "matka play online",
+      "how to play matka",
+      "dpsara777 matka play"
+    ],
+    faqs: [
+      {
+        question: "How do I start Matka play?",
+        answer: "Create an account with your mobile number and MPIN, add a small balance, read the game rules, then book a number before the market cut-off time."
+      },
+      {
+        question: "Which markets are best for a new player?",
+        answer: "Start with a single market that you can watch every day, such as Kalyan or Milan Day. Learn its timings and chart before you add more markets."
+      },
+      {
+        question: "Can I play Matka for free?",
+        answer: "You can study results and charts for free. A bid needs a wallet balance. Use the chart pages to practise your reading without money."
+      }
+    ],
+    content: `
+**Matka play** is simple to learn, but a good player studies first. Use this page as a short start guide.
+
+### Learn the parts of a result
+- **Open pana:** three digits at open time.
+- **Jodi:** the two digit open and close pair.
+- **Close pana:** three digits at close time.
+
+Read the result card in this order. The Jodi is not final before the close number.
+
+### Know the game types
+Single, Jodi, pana and sangam games pay at different rates. Read the rate table once, then pick one or two types that you understand well.
+
+### Make a plan before you play
+1. Fix a small budget for the day.
+2. Pick one market and follow it for a week with no bids.
+3. Write down the results you see.
+4. Start with small amounts.
+5. Stop when the budget ends.
+
+### Play on the official site
+Play only on DPSara777.com or in the official app. Clone sites copy the name and the layout, but they do not pay. Check the address bar each day.
+    `
+  },
+  "kalyan-matka-app": {
+    title: "Kalyan Matka App | Live Kalyan Result & Chart on Android | DPSara777",
+    description:
+      "Get the official Kalyan Matka app for Android. See the live Kalyan open, Jodi and close result, read the chart, and get a result alert on your phone.",
+    h1: "Kalyan Matka App - Live Result on Your Phone",
+    keywords: [
+      "kalyan matka app",
+      "kalyan matka app download",
+      "kalyan result app",
+      "kalyan chart app",
+      "dpsara777 kalyan matka app"
+    ],
+    faqs: [
+      {
+        question: "What does the Kalyan Matka app show?",
+        answer: "It shows the live Kalyan open pana, Jodi and close pana, the Kalyan Jodi chart, the Kalyan pana chart, and your bids for the market."
+      },
+      {
+        question: "When does the Kalyan result come?",
+        answer: "Kalyan open comes around 04:30 PM and close around 06:30 PM. The app updates the card the moment each value is declared."
+      },
+      {
+        question: "Is the app the same as the website?",
+        answer: "Yes. Both use your one DPSara777 account, so your wallet, bids and results match."
+      }
+    ],
+    content: `
+The **Kalyan Matka app** keeps the busiest market of the day in your hand.
+
+### Open the card, read the result
+1. Open the app before 04:30 PM.
+2. The open pana appears first.
+3. The Jodi appears after the close number.
+4. The close pana finishes the day.
+
+### Chart on a small screen
+Swipe the chart tab to move between months. Turn the phone sideways to read a full month at one time. The record stays on the phone after the first load.
+
+### Alerts, not refresh
+Turn on result alerts to get one message for each market. With alerts on, you can keep the phone in your pocket and check only when the result is out.
+
+### Install and log in
+Download the APK from the official link, install it, then log in with your mobile number and MPIN. Keep the MPIN private. Support never asks for it.
+    `
+  },
+  "kalyan-result-play": {
+    title: "Kalyan Result Play | Check Kalyan Result & Play Online | DPSara777",
+    description:
+      "Check the Kalyan result and play online in the same place. See open, Jodi and close values live, then book a number before the next cut-off time.",
+    h1: "Kalyan Result Play - Result and Play in One Place",
+    keywords: [
+      "kalyan result play",
+      "kalyan result today play",
+      "kalyan result live",
+      "play kalyan matka",
+      "dpsara777 kalyan play"
+    ],
+    faqs: [
+      {
+        question: "Can I play Kalyan after the result?",
+        answer: "A Kalyan bid closes before the open time. After the result you can study the chart and book for the next market day, not for the same draw."
+      },
+      {
+        question: "Where can I see the Kalyan result live?",
+        answer: "The Kalyan card on the DPSara777 home page shows the live value. The app sends an alert as soon as the value is declared."
+      },
+      {
+        question: "Do I need a chart before I play?",
+        answer: "A chart is not required, but it helps you see repeated panels and pairs. Read a week of records before you book."
+      }
+    ],
+    content: `
+This page joins two jobs: check the **Kalyan result**, then **play** for the next open.
+
+### Check the result first
+Open the Kalyan card. Read the open pana, then the Jodi, then the close pana. Compare the values with yesterday on the Kalyan chart page.
+
+### Then plan the next play
+- Note the panels that repeated this week.
+- Note the cut pairs and red pairs.
+- Pick a game type that you know the rate for.
+- Keep the amount small.
+
+### Timings to remember
+Kalyan open is around 04:30 PM and close is around 06:30 PM. Bids close before the open time. The app shows the time left on the market card.
+
+### Play safely
+Use the official app or DPSara777.com only. Keep your MPIN private. Set a budget for the day and stop when it ends. A result is never sure.
+    `
+  },
+  "matka-game": {
+    title: "Matka Game | Play Matka Game Online, Live Result & Rates | DPSara777",
+    description:
+      "Play the Matka game online on DPSara777. See live open, Jodi and close values, read the rate chart, and book a number in the official app.",
+    h1: "Matka Game - Play Online with Live Result",
+    keywords: [
+      "matka game",
+      "matka game online",
+      "play matka game",
+      "matka game app",
+      "dpsara777 matka game"
+    ],
+    faqs: [
+      {
+        question: "What is the Matka game?",
+        answer: "The Matka game is a number game with a daily open and close draw. You pick a Jodi, a pana or a single number, and the result decides the payout."
+      },
+      {
+        question: "Can I watch the Matka game for free?",
+        answer: "Yes. All live results, Jodi charts and pana charts on DPSara777 are free to see. You need an account only when you want to book a number."
+      },
+      {
+        question: "Which Matka game gives the best rate?",
+        answer: "Each game type has a fixed rate. Read the Matka game rate page before you play, then pick one type that you understand well."
+      }
+    ],
+    content: `
+The **Matka game** is a daily number game. One market opens at a fixed time, the draw gives three digits, and the result decides the payout.
+
+### How one round works
+1. Pick a market with a time that suits you.
+2. Choose a game type: single ank, Jodi, pana or sangam.
+3. Book your number before the cut-off time.
+4. Watch the live result on the market card.
+5. The app adds the win to your wallet.
+
+### Start with one market
+New players should follow one market for a week before they book. Write down the open pana, the Jodi and the close pana each day. After a week you can see the panels that repeat.
+
+### Play on the official app
+The Matka game on DPSara777 runs in the app and on the website with the same account. Download the APK from the official link only. Clone sites copy the name but they do not pay.
+
+### Play with a limit
+Set a small budget for the day. Stop when the budget ends. A result is never sure, so never play with money that you need for something else.
+    `
+  },
+  "matka-game-rate": {
+    title: "Matka Game Rate | Full Matka Game Rate Chart 2026 | DPSara777",
+    description:
+      "See the full Matka game rate chart for single, Jodi, pana and sangam games. Learn how the Matka full game rate works before you book a number.",
+    h1: "Matka Game Rate - Full Rate Chart",
+    keywords: [
+      "matka game rate",
+      "matka full game rate",
+      "matka rate chart",
+      "jodi rate matka",
+      "dpsara777 matka rate"
+    ],
+    faqs: [
+      {
+        question: "What is the Matka full game rate?",
+        answer: "The Matka full game rate is the payout for each game type. A single ank pays a small amount, a Jodi pays more, and a pana or sangam pays the most. The rate is fixed for each type."
+      },
+      {
+        question: "Does the rate change each day?",
+        answer: "No. The rate for each game type stays the same. Only the number of players and the market timings change."
+      },
+      {
+        question: "Where can I see the rate in the app?",
+        answer: "Open any market card and tap the rate icon. The full list of game types and their rates opens on one screen."
+      }
+    ],
+    content: `
+The **Matka game rate** is the amount you get for a winning number. Each game type has its own rate.
+
+### The four game types
+- **Single ank:** one digit from 0 to 9. The smallest rate and the simplest game.
+- **Jodi:** the open digit and the close digit as a pair. A higher rate than single ank.
+- **Pana or panel:** three digits in one draw. A high rate.
+- **Sangam:** a mix of open and close pana. The highest rate and the hardest to win.
+
+### How the rate works
+If you book 10 on a type with a rate of 95, a win pays 950. The rate is the same on every market. Only the game type changes the amount.
+
+### Read the rate before you book
+Open the rate screen, read the four types, and pick one. Do not mix all four types on the same day. Pick one, learn it, then add a second type later.
+
+### Keep the limit
+The rate is not a promise. A high rate also means a lower chance to win. Play only with a budget that you can lose.
+    `
+  },
+  "casino-game": {
+    title: "Casino Game | Play Casino Games Online in India | DPSara777",
+    description:
+      "Play casino games online on DPSara777. See live tables, simple rules, fast payouts and one wallet for every game. Start with a small limit.",
+    h1: "Casino Game - Play Online in One App",
+    keywords: [
+      "casino game",
+      "casino game online",
+      "play casino online",
+      "casino games india",
+      "dpsara777 casino game"
+    ],
+    faqs: [
+      {
+        question: "Which casino games are on DPSara777?",
+        answer: "Live tables, spin wheel, chakri, andar bahar, funtarget and card games. All games use one wallet, so you move between them without a new deposit."
+      },
+      {
+        question: "What is the smallest amount I can start with?",
+        answer: "You can start with a small amount and raise it later. Set a daily limit in the app before your first game."
+      },
+      {
+        question: "How fast is a payout?",
+        answer: "Withdrawals go to your bank account or UPI. Most requests finish the same day after a check of your account details."
+      }
+    ],
+    content: `
+A **casino game** gives you a table, a rule set and a result in a few minutes. DPSara777 puts the tables in one app.
+
+### The games you can play
+- **Spin wheel:** turn the wheel and land on a prize.
+- **Chakri:** a fast round game with simple rules.
+- **Andar bahar:** a card game with two sides.
+- **Funtarget:** a quick card round with a target card.
+- **Card tables:** the classic games with a live dealer.
+
+### Start small
+Read the rules of one game first. Play the smallest stake for ten rounds. Then you know the speed of the table and the size of a loss.
+
+### One wallet, one account
+Your balance works on every table. You do not need a new deposit to change a game. Open the wallet screen to see your play history and your wins.
+
+### Play safe
+Set a limit before you open a table. Take a break after each hour. If a game stops being fun, close the app. Support never asks for your MPIN or a password.
+    `
+  },
+  "spin-wheel-game": {
+    title: "Spin Wheel Game | Play Spin Wheel & Win Online | DPSara777",
+    description:
+      "Play the spin wheel game online on DPSara777. Turn the wheel, land on a prize, and get the win in your wallet in seconds. Simple rules, fast rounds.",
+    h1: "Spin Wheel Game - Turn, Land, Win",
+    keywords: [
+      "spin wheel game",
+      "spin wheel online",
+      "wheel game",
+      "spin and win game",
+      "dpsara777 spin wheel"
+    ],
+    faqs: [
+      {
+        question: "How do I play the spin wheel game?",
+        answer: "Pick a stake, tap spin, and the wheel stops on a segment. The segment sets the prize. The app credits the win to your wallet at once."
+      },
+      {
+        question: "Is the spin wheel game random?",
+        answer: "Yes. Each spin is separate and the wheel stops at random. No number of past spins changes the next spin."
+      },
+      {
+        question: "Can I play the spin wheel on a phone?",
+        answer: "Yes. The wheel is built for the phone screen. Open it in the DPSara777 app or in the mobile browser."
+      }
+    ],
+    content: `
+The **spin wheel game** is the simplest table in the app. You pick a stake, you turn the wheel, and the segment under the pointer is your prize.
+
+### How a round works
+1. Pick a stake on the wheel screen.
+2. Tap spin. The wheel starts with a short animation.
+3. The pointer stops on one segment.
+4. The prize goes to your wallet.
+
+### Read the wheel first
+Look at the segments before you spin. Some wheels have many small prizes and one large prize. Others have fewer segments with a flat prize. Pick the wheel that matches your limit for the day.
+
+### Keep the stake flat
+A common mistake is to raise the stake after a loss. Keep the same stake for every spin. When your daily limit ends, stop.
+
+### Fair play
+Each spin is random and separate. There is no pattern to follow. Play for fun, with money that you can lose.
+    `
+  },
+  "chakri-game": {
+    title: "Chakri Game | Play Chakri Game Online & Win Real Cash | DPSara777",
+    description:
+      "Play the chakri game online on DPSara777. Choose your stake, take a fast round, and get the result on the same screen. Simple rules for new players.",
+    h1: "Chakri Game - Fast Rounds, Simple Rules",
+    keywords: [
+      "chakri game",
+      "chakri game online",
+      "play chakri",
+      "chakri game app",
+      "dpsara777 chakri"
+    ],
+    faqs: [
+      {
+        question: "What is the chakri game?",
+        answer: "Chakri is a fast round game with a small board. You pick a spot, the round starts, and the result comes on the same screen in a few seconds."
+      },
+      {
+        question: "How long is one chakri round?",
+        answer: "Most rounds finish in under a minute. The timer on the screen shows the time left before the round closes."
+      },
+      {
+        question: "Do I need an app to play chakri?",
+        answer: "No. You can play in the mobile browser. The DPSara777 app is faster and it sends a result alert."
+      }
+    ],
+    content: `
+The **chakri game** is a short round game. The board is small, the timer is short, and the result shows up at once.
+
+### How to start
+1. Open the chakri table in the app.
+2. Read the board and the stakes.
+3. Pick a spot and set your amount.
+4. Wait for the round to close and for the result.
+
+### Use the timer
+The timer tells you how long the round stays open. Do not join in the last second. If the round closes while you book, the app cancels the entry and returns the amount.
+
+### Keep a record
+Open your play history after each session. A record shows the rounds you won and the rounds you lost. Most players learn more from a record than from a tip.
+
+### Play with care
+Chakri rounds are fast, so a limit can end in a short time. Set the limit in the app before you open the table. Stop when the limit ends.
+    `
+  },
+  "andar-bahar-game": {
+    title: "Andar Bahar Game | Play Andar Bahar Online Live | DPSara777",
+    description:
+      "Play the andar bahar game online on DPSara777. Pick andar or bahar, watch the live cards, and get the result in seconds. Learn the rules in one minute.",
+    h1: "Andar Bahar Game - Play the Classic Card Game",
+    keywords: [
+      "andar bahar game",
+      "andar bahar online",
+      "play andar bahar",
+      "andar bahar rules",
+      "dpsara777 andar bahar"
+    ],
+    faqs: [
+      {
+        question: "What are the rules of andar bahar?",
+        answer: "One card is the joker. Cards then go to the andar side and the bahar side in turn. The side that gets a card equal to the joker wins."
+      },
+      {
+        question: "Should I pick andar or bahar?",
+        answer: "Both sides win about half the time. Pick one side and keep it for the session. A change of side after a loss does not change the next card."
+      },
+      {
+        question: "Is the dealer live?",
+        answer: "The andar bahar table on DPSara777 runs on a live feed, so you see each card as it comes."
+      }
+    ],
+    content: `
+**Andar bahar** is the classic two-side card game. It takes one minute to learn and it moves fast.
+
+### The rules in short
+1. The dealer shows one card. This card is the joker.
+2. The dealer puts the next card on the andar side.
+3. The next card goes to the bahar side.
+4. Cards go side to side until a card matches the joker.
+5. The side with the match wins.
+
+### Pick a side and stay
+Andar and bahar both win about half the time. Pick one side at the start and keep it. Changing sides after each loss is a common mistake.
+
+### Watch a few rounds first
+Watch five rounds with no stake. You will see the speed of the table and how often the round ends early.
+
+### Set your limit
+Andar bahar rounds end quickly. Set a daily limit in the app. Stop when it ends. The next card is always a new chance, so never chase a loss.
+    `
+  },
+  "funtarget-game": {
+    title: "Funtarget Game | Play Funtarget Online & Check Result | DPSara777",
+    description:
+      "Play the funtarget game online on DPSara777. See the target card, take a quick round, and get the result at once. Simple rules for new players.",
+    h1: "Funtarget Game - Quick Card Rounds",
+    keywords: [
+      "funtarget game",
+      "fun target game",
+      "funtarget online",
+      "funtarget result",
+      "dpsara777 funtarget"
+    ],
+    faqs: [
+      {
+        question: "What is the funtarget game?",
+        answer: "Funtarget is a quick card round. One card is the target, then cards come one by one. The round ends when a card hits the target."
+      },
+      {
+        question: "How do I see the funtarget result?",
+        answer: "The result shows on the table as soon as the round ends, and it stays in your play history. You can also follow the live card feed."
+      },
+      {
+        question: "Can I play funtarget on a slow connection?",
+        answer: "Yes. The table uses a light card feed. On a slow network, wait for the round to load fully before you book."
+      }
+    ],
+    content: `
+**Funtarget** is a quick card round with one aim: hit the target card.
+
+### How a round goes
+1. The table shows the target card.
+2. Cards come out one by one.
+3. A card that matches the target ends the round.
+4. The result and your payout show on the screen.
+
+### Learn the table first
+Watch three rounds with no stake. Note how many cards come out on average. This gives you a feel for the length of a round.
+
+### Keep the stake small
+A quick round can invite a bigger stake. Keep the same small stake for the session. A short round is not a better chance.
+
+### Use the history
+The play history lists each round and the result. Read it after a session. It shows your real numbers, not your memory of the wins.
+
+### Play with a limit
+Set a daily limit before your first round. Stop when it ends. Play with money that you can lose, and take a break when the game stops being fun.
+    `
+  },
+  "gk-game": {
+    title: "GK Game | Play GK Quiz Game Online & Win | DPSara777",
+    description:
+      "Play the GK game online on DPSara777. Answer simple general knowledge questions, take a quick round, and win with your own knowledge.",
+    h1: "GK Game - Play a General Knowledge Round",
+    keywords: [
+      "gk game",
+      "gk quiz game",
+      "general knowledge game",
+      "play gk online",
+      "dpsara777 gk game"
+    ],
+    faqs: [
+      {
+        question: "What is the GK game?",
+        answer: "The GK game is a quiz round. You get a general knowledge question with a few answers and a short timer. A correct answer wins the round."
+      },
+      {
+        question: "Do I need to study for the GK game?",
+        answer: "No. The questions are simple and cover India, sports, films, science and daily life. You can also play the free practice round first."
+      },
+      {
+        question: "How much time do I get for one question?",
+        answer: "The timer shows the time left. It is short, so read all the answers before you tap."
+      }
+    ],
+    content: `
+The **GK game** is a quiz round. It uses your own knowledge, not a draw.
+
+### How a round works
+1. A question opens with three or four answers.
+2. A short timer starts.
+3. Tap one answer before the timer ends.
+4. A correct answer wins the round.
+
+### Play the practice round
+A practice round has no stake. Use it to learn the speed of the timer and the style of the questions.
+
+### Read all answers first
+Most wrong answers come from a fast tap. Read every option before you choose. If you are not sure, skip the round. A skip costs nothing.
+
+### Topics you will see
+India, states and capitals, sports, films, science, history and everyday numbers.
+
+### Play with a small stake
+Knowledge helps, but a round is still a chance. Set a limit for the day and keep the stake small. Stop when the limit ends.
+    `
+  },
+  "sara-games": {
+    title: "Sara Games | Play All Sara Games Online in One App | DPSara777",
+    description:
+      "Play sara games online on DPSara777. Find the sara rounds, the result cards, the timings and the rates in one app with one wallet.",
+    h1: "Sara Games - All Rounds in One App",
+    keywords: [
+      "sara games",
+      "sara game online",
+      "play sara game",
+      "sara game result",
+      "dpsara777 sara games"
+    ],
+    faqs: [
+      {
+        question: "What are sara games?",
+        answer: "Sara games are fast number rounds that run through the day. Each round has a short open time, a result, and a fixed rate for each bet type."
+      },
+      {
+        question: "How often does a sara round run?",
+        answer: "Many sara rounds run each hour. The round list in the app shows the next open time and the time left to book."
+      },
+      {
+        question: "Is the sara result live?",
+        answer: "Yes. The result card updates the moment the round closes, and the record stays in the chart for the day."
+      }
+    ],
+    content: `
+**Sara games** are the fast rounds. A new round opens many times each hour, so you never wait long for a result.
+
+### Where to find them
+Open the game list in the app. The sara rounds sit in their own group, with the next open time and the time left.
+
+### How a round works
+1. Pick a sara round from the list.
+2. Choose your number or bet type.
+3. Book before the round closes.
+4. The result card shows the number at once.
+
+### Fast rounds need a small limit
+Because a round ends in minutes, a limit can end fast. Set the daily limit in the app before your first round. Keep the stake flat for every round.
+
+### One wallet for every round
+Your balance works on all sara rounds and all markets. Open the wallet screen to see each round you booked and the result.
+
+### Play safe
+Play only on DPSara777.com or in the official app. Keep your MPIN private. Stop when your limit ends.
+    `
+  },
+  "mahadev-bookie-game": {
+    title: "Mahadev Bookie Game | Play Mahadev Bookie Online Guide | DPSara777",
+    description:
+      "Looking for the Mahadev bookie game? Read this short guide on how bookie games work, what to check before you play, and where to play safely online.",
+    h1: "Mahadev Bookie Game - Safe Play Guide",
+    keywords: [
+      "mahadev bookie game",
+      "mahadev bookie",
+      "bookie game online",
+      "mahadev bookie id",
+      "dpsara777 bookie game"
+    ],
+    faqs: [
+      {
+        question: "What is a bookie game?",
+        answer: "A bookie game is a betting round that runs through an agent or an online book. The book sets the rate, and the round has an open and a close time."
+      },
+      {
+        question: "Is the Mahadev bookie game on DPSara777?",
+        answer: "DPSara777 is our own platform. It has its own tables, its own wallet and its own support. This page explains how bookie games work so you can compare sites."
+      },
+      {
+        question: "How do I check a bookie site before I play?",
+        answer: "Check the domain name, the payout record, the support channel and the withdrawal time. Ask for a small test withdrawal before you deposit more."
+      }
+    ],
+    content: `
+The **Mahadev bookie game** is a common search. This page explains how a bookie game works, so you can check any site before you put money in it.
+
+### What a bookie game is
+A bookie game runs through a book or an agent. The book gives you an ID, sets the rate for each bet type, and runs rounds with an open and a close time.
+
+### What to check before you play
+- **The domain:** a real site keeps one address. A clone changes it every week.
+- **The payout record:** look for players who show a withdrawal, not only a win.
+- **The support:** a real site answers on chat or on a phone number.
+- **The withdrawal time:** ask how long a payout takes before you deposit.
+- **The rate:** read the full rate list. A hidden cut is a bad sign.
+
+### Test with a small amount
+Deposit a small amount first, play one round, and ask for a withdrawal. Do this before a large deposit. A site that pays a small amount will pay a large one.
+
+### Where we stand
+DPSara777 is our own platform. We do not use the Mahadev name. We publish our rates, our timings and our support on this site.
+
+### Play with care
+A bookie game is still a game of chance. Set a budget, keep the stake small, and stop when the budget ends.
+    `
+  },
+  "mahadev-mumbaiwala-game": {
+    title: "Mahadev Mumbaiwala Game | Play Online Guide & Result | DPSara777",
+    description:
+      "Searching for the Mahadev Mumbaiwala game? Read how Mumbai bookie rounds work, the timings, the rate check, and the safe way to play online.",
+    h1: "Mahadev Mumbaiwala Game - What to Know",
+    keywords: [
+      "mahadev mumbaiwala game",
+      "mahadev mumbaiwala",
+      "mumbaiwala bookie",
+      "mahadev mumbaiwala result",
+      "dpsara777 mumbaiwala"
+    ],
+    faqs: [
+      {
+        question: "What is the Mahadev Mumbaiwala game?",
+        answer: "It is a bookie round that uses the Mumbai name. A book or an agent gives the ID, and the round has a fixed open time and a fixed rate."
+      },
+      {
+        question: "Does DPSara777 run Mumbaiwala rounds?",
+        answer: "No. DPSara777 runs its own markets and its own tables. This page is a guide to the name, so you can compare sites with care."
+      },
+      {
+        question: "How can I tell a real site from a clone?",
+        answer: "Check the domain, the support channel and a small test withdrawal. A clone asks for a deposit before it shows any proof of payout."
+      }
+    ],
+    content: `
+The **Mahadev Mumbaiwala game** is a bookie name with a Mumbai label. Many sites use the name, and most of them are not the same site.
+
+### How the name works
+A bookie name spreads through agents. Each agent gives an ID and a rate. The name does not prove that two sites are the same business.
+
+### Check the site in five steps
+1. Read the full domain name, letter by letter.
+2. Ask for the full rate list before you deposit.
+3. Ask the support team a question and time the reply.
+4. Deposit a small amount and play one round.
+5. Ask for a small withdrawal and check the time.
+
+### Timings and results
+A bookie round has one open time and one close time. Note the time before you book. A result that comes late is a risk, not a feature.
+
+### Our platform
+DPSara777 is our own site. We publish our markets, our rates and our timings. We do not use the Mahadev name.
+
+### Play with a limit
+Every round is a chance, not a plan. Set a daily limit, keep the stake flat, and stop when the limit ends.
+    `
+  },
+  "sara777": {
+    title: "Sara777 | Sara777 Game Login, App Download & Result | DPSara777",
+    description:
+      "Sara777 guide for players in India. See how to log in, download the app, check the result, and pick a safe site before you play a sara round.",
+    h1: "Sara777 - Login, App and Result Guide",
+    keywords: [
+      "sara777",
+      "sara777 game",
+      "sara777 login",
+      "sara777 app download",
+      "dpsara777 sara777"
+    ],
+    faqs: [
+      {
+        question: "How do I log in to a sara777 account?",
+        answer: "Log in with your mobile number and your MPIN or password. Never share the MPIN with an agent or with support."
+      },
+      {
+        question: "Is sara777 the same as DPSara777?",
+        answer: "No. DPSara777 is our own platform. Many sites use a similar name, so read the domain name before you log in."
+      },
+      {
+        question: "Where can I see the sara result?",
+        answer: "Open the sara round in the app. The result card shows the number at once, and the chart keeps the record for the day."
+      }
+    ],
+    content: `
+**Sara777** is a common search for fast sara rounds. Use this guide to log in, install the app, and check the result without a mistake.
+
+### Log in
+1. Open the official site in your browser or in the app.
+2. Type your mobile number.
+3. Type your MPIN or password.
+4. Check the wallet on the home screen.
+
+### Download the app
+Take the APK only from the official link. Before you install, check the app name and the publisher. Delete any file that came from a chat group.
+
+### Check the result
+Open the sara round in the list. The result card shows the number as soon as the round closes. The chart keeps each round for the day.
+
+### Read the name with care
+Many sites use a name like sara777. Read the domain letter by letter. A clone site copies the look, but it does not pay.
+
+### Play with a limit
+Sara rounds end fast, so a limit can end fast too. Set the limit before the first round and stop when it ends.
+    `
   }
 };

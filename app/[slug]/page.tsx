@@ -156,9 +156,14 @@ export default function SeoPage({ params }: Props) {
         }
       : null;
 
-  // Other related SEO pages for internal linking
-  const otherSlugs = Object.keys(seoPages).filter((s) => s !== params.slug);
-  const relatedSlugs = otherSlugs.slice(0, 8);
+  // Related SEO pages for internal linking.
+  // Rotate from the current page so every page receives links from its neighbours.
+  const allSlugs = Object.keys(seoPages);
+  const currentIndex = allSlugs.indexOf(params.slug);
+  const relatedSlugs = [
+    ...allSlugs.slice(currentIndex + 1),
+    ...allSlugs.slice(0, currentIndex),
+  ].slice(0, 8);
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-200">

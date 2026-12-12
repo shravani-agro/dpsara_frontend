@@ -675,8 +675,8 @@ export async function GET(request: Request, { params }: { params: { slug: string
 
     if (filePath === 'index.html') {
       const homeTitle = 'DPSara777 Official — Live Satta Matka Result Today | Free Jodi & Pana Charts';
-      const homeDesc = 'Skip fake clone sites. DPSara777.com is the original official hub for live Kalyan, Milan, Sridevi, Time Bazar results, full jodi/pana chart history, and official DPSara 777 app download — fast, verified, trusted.';
-      const homeKeywords = 'DPSara777 Official, DPSara 777 original website, DPSara live result today, DPSara Satta matka, DPSara777 app download, dpsara download APK, satta matka result today, kalyan chart dpsara, jodi chart, pana chart, DPSara Kalyan Result, official satta matka charts, DPSara Matka App, Kalyan Satta Matka Bazar';
+      const homeDesc = 'DPSara777.com is the original official Matka booking and Matka play site. Check live Kalyan, Milan and Sridevi results, read jodi and pana charts, and get the Kalyan Matka app and Satta Matka app download.';
+      const homeKeywords = 'DPSara777 Official, DPSara 777 original website, DPSara live result today, DPSara Satta matka, DPSara777 app download, dpsara download APK, satta matka result today, kalyan chart dpsara, jodi chart, pana chart, DPSara Kalyan Result, official satta matka charts, DPSara Matka App, Kalyan Satta Matka Bazar, matka booking, matka booking app, matka play, kalyan matka app, kalyan result play, satta matka app, matka game, matka full game rate, spin wheel game, chakri game, andar bahar game, gk game, sara games, sara777';
 
       $('title').text(homeTitle);
       $('meta[name="description"]').attr('content', homeDesc);

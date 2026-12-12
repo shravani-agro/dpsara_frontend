@@ -28,6 +28,7 @@ export default function robots(): MetadataRoute.Robots {
           '/login/',
           '/mpin-login/',
           '/mpin-change/',
+          '/mobile-number/',
           '/campaigns/',
           '/dynamic/',
         ],
