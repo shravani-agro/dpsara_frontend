@@ -22,11 +22,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const canonicalUrl = `https://dpsara777.com/${params.slug}`;
 
   return {
-    title: pageData.title,
+    // Absolute title: page titles already carry the brand, so the layout
+    // template must not add "| DPSara777 Official" a second time.
+    title: { absolute: pageData.title },
     description: pageData.description,
     keywords: pageData.keywords || ["satta matka", "kalyan matka", "dpsara777"],
     alternates: {
       canonical: canonicalUrl,
+      languages: {
+        "en-IN": canonicalUrl,
+        "x-default": canonicalUrl,
+      },
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
     },
     openGraph: {
       title: pageData.title,
@@ -113,7 +129,15 @@ export default function SeoPage({ params }: Props) {
       },
     },
     datePublished: "2024-01-01T00:00:00+05:30",
-    dateModified: "2026-11-02T12:00:00+05:30",
+    dateModified: "2026-12-12T00:00:00+05:30",
+    inLanguage: "en-IN",
+    keywords: (pageData.keywords || []).join(", "),
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": "https://dpsara777.com/#website",
+      name: "DPSara777",
+      url: "https://dpsara777.com/",
+    },
   };
 
   const faqSchema =
@@ -133,7 +157,8 @@ export default function SeoPage({ params }: Props) {
       : null;
 
   // Other related SEO pages for internal linking
-  const relatedSlugs = Object.keys(seoPages).filter((s) => s !== params.slug).slice(0, 6);
+  const otherSlugs = Object.keys(seoPages).filter((s) => s !== params.slug);
+  const relatedSlugs = otherSlugs.slice(0, 8);
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-200">
