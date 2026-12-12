@@ -1448,5 +1448,331 @@ Many sites use a name like sara777. Read the domain letter by letter. A clone si
 ### Play with a limit
 Sara rounds end fast, so a limit can end fast too. Set the limit before the first round and stop when it ends.
     `
-  }
+  },
+  "mahadev777": {
+    title: "Mahadev777 | Mahadev777 Review, Info & Safety Guide | DPSara777",
+    description:
+      "Mahadev777 review and safety guide. Learn how to check the official Mahadev777 website, app, login and contact details, and how to avoid clone sites.",
+    h1: "Mahadev777 - Review & Safety Guide",
+    keywords: [
+      "Mahadev777",
+      "Mahadev777 official",
+      "Mahadev777 website",
+      "Mahadev777 app",
+      "Mahadev777 online",
+      "Mahadev777 review",
+      "Mahadev777 download",
+      "Mahadev777 login",
+      "Mahadev777 contact",
+      "Mahadev777 information"
+    ],
+    faqs: [
+      {
+        question: "What is Mahadev777?",
+        answer: "Mahadev777 is a name used by an online gaming platform. This page is an independent review and safety guide, not an official Mahadev777 page."
+      },
+      {
+        question: "How do I check if a Mahadev777 site is official?",
+        answer: "Read the domain name letter by letter. Clone sites copy the look but change one letter. Use only the link you saved yourself."
+      },
+      {
+        question: "Does Mahadev777 support ask for my MPIN or OTP?",
+        answer: "No official support asks for your MPIN or OTP. Anyone who asks is trying to take your account."
+      }
+    ],
+    content: `\nMahadev777 is a name many players search for. This page is an independent review and safety guide. It is not the official Mahadev777 website.\n\n### Check the name and the domain\nRead the address bar before you type any number. Clone sites copy the logo and the layout. One changed letter in the domain is enough to lose your money. Save the official link in your bookmarks and open the bookmark each time.\n\n### Login and account safety\nUse a strong MPIN that you do not use on your bank card. Never share the MPIN or OTP. If a caller says they are from support and asks for them, hang up.\n\n### App download\nTake the app file only from the official link. Files from chat groups can carry malware. Check the app name and publisher before you install.\n\n### Play with a limit\nSet a daily budget before your first game. Stop when the budget ends. A result is never sure, so never play with money you need for something else.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. You can compare both platforms and pick the one that fits you.\n    `,
+  },
+  "laxmi-matka": {
+    title: "Laxmi Matka | Laxmi Matka Review, App & Website Guide | DPSara777",
+    description:
+      "Laxmi Matka review and safety guide. Learn about the Laxmi Matka app and website, how to check the official domain, and how to play safely.",
+    h1: "Laxmi Matka - Review & Safety Guide",
+    keywords: [
+      "Laxmi Matka",
+      "Laxmi Games",
+      "Laxmi Matka app",
+      "Laxmi Matka website"
+    ],
+    faqs: [
+      {
+        question: "What is Laxmi Matka?",
+        answer: "Laxmi Matka is a name used by an online number gaming platform. This page is an independent review, not an official Laxmi Matka page."
+      },
+      {
+        question: "How do I find the official Laxmi Matka app?",
+        answer: "Download the app only from the official website link. Check the app name and publisher before you install."
+      },
+      {
+        question: "Is Laxmi Matka safe?",
+        answer: "Safety depends on the site you use. Read the domain, keep your MPIN private, and start with a small amount."
+      }
+    ],
+    content: `\nLaxmi Matka is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar letter by letter. Clone sites copy the look. Save the official link in your bookmarks.\n\n### App and website\nUse the official website to reach the app download link. Do not install an APK that a stranger sends in a chat.\n\n### Account safety\nKeep your MPIN and OTP private. No support team asks for them.\n\n### Play with a limit\nSet a daily budget and stop when it ends. A result is never sure.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both and choose what fits you.\n    `,
+  },
+  "matka-24x7": {
+    title: "24x7 Matka | 24x7 Matka Review & Safety Guide | DPSara777",
+    description:
+      "24x7 Matka review and safety guide. Learn how round-the-clock Matka markets work, how to check results, and how to play safely.",
+    h1: "24x7 Matka - Review & Safety Guide",
+    keywords: ["24x7 Matka", "matka 24x7", "24/7 matka"],
+    faqs: [
+      {
+        question: "What is 24x7 Matka?",
+        answer: "24x7 Matka refers to number markets that run at all hours of the day, with many small rounds instead of one daily draw."
+      },
+      {
+        question: "How do I check 24x7 Matka results?",
+        answer: "Open the market card on the official site. The result shows as soon as the round closes."
+      },
+      {
+        question: "Is 24x7 Matka safe?",
+        answer: "Safety depends on the platform. Check the domain, keep your MPIN private, and set a daily limit."
+      }
+    ],
+    content: `\n24x7 Matka means markets that run at all hours. Many small rounds run each day instead of one draw.\n\n### How a round works\n1. Pick a round that is still open.\n2. Choose a number and amount.\n3. Send the bid before the cut-off.\n4. Read the result when the round closes.\n\n### Safety\nCheck the domain letter by letter. Keep your MPIN and OTP private. Start with a small amount.\n\n### Play with a limit\nRounds end fast, so a limit can end fast too. Set the limit before the first round and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 runs regular markets with clear timings. You can compare both and choose what fits you.\n    `,
+  },
+  "gama-567": {
+    title: "GAMA 567 | GAMA 567 Review & Safety Guide | DPSara777",
+    description:
+      "GAMA 567 review and safety guide. Learn how to check the official site, avoid clones, and play with a clear limit.",
+    h1: "GAMA 567 - Review & Safety Guide",
+    keywords: ["GAMA 567", "gama 567 game", "gama567"],
+    faqs: [
+      {
+        question: "What is GAMA 567?",
+        answer: "GAMA 567 is a name used by an online gaming platform. This page is an independent review, not an official GAMA 567 page."
+      },
+      {
+        question: "How do I avoid clone sites?",
+        answer: "Read the domain name letter by letter and save the official link in your bookmarks."
+      },
+      {
+        question: "Does support ask for my MPIN?",
+        answer: "No. No support team asks for your MPIN or OTP."
+      }
+    ],
+    content: `\nGAMA 567 is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "shri-ganesh-matka": {
+    title: "Shri Ganesh Matka | Shri Ganesh Matka Review & Safety Guide | DPSara777",
+    description:
+      "Shri Ganesh Matka review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "Shri Ganesh Matka - Review & Safety Guide",
+    keywords: ["Shri Ganesh Matka", "shri ganesh matka game"],
+    faqs: [
+      {
+        question: "What is Shri Ganesh Matka?",
+        answer: "Shri Ganesh Matka is a name used by an online number gaming platform. This page is an independent review."
+      },
+      {
+        question: "How do I check the official site?",
+        answer: "Read the domain letter by letter and save the official link in your bookmarks."
+      },
+      {
+        question: "Is it safe?",
+        answer: "Safety depends on the platform. Check the domain, keep your MPIN private, and start with a small amount."
+      }
+    ],
+    content: `\nShri Ganesh Matka is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "d-group-matka": {
+    title: "D Group Matka | D Group Matka Review & Safety Guide | DPSara777",
+    description:
+      "D Group Matka review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "D Group Matka - Review & Safety Guide",
+    keywords: ["D Group Matka", "d group matka game"],
+    faqs: [
+      {
+        question: "What is D Group Matka?",
+        answer: "D Group Matka is a name used by an online number gaming platform. This page is an independent review."
+      },
+      {
+        question: "How do I avoid clone sites?",
+        answer: "Read the domain letter by letter and save the official link."
+      },
+      {
+        question: "Does support ask for my MPIN?",
+        answer: "No. No support team asks for your MPIN or OTP."
+      }
+    ],
+    content: `\nD Group Matka is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "rs-matka": {
+    title: "RS Matka | RS Matka Review & Safety Guide | DPSara777",
+    description:
+      "RS Matka review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "RS Matka - Review & Safety Guide",
+    keywords: ["RS Matka", "rs matka game"],
+    faqs: [
+      {
+        question: "What is RS Matka?",
+        answer: "RS Matka is a name used by an online number gaming platform. This page is an independent review."
+      },
+      {
+        question: "How do I check the official site?",
+        answer: "Read the domain letter by letter and save the official link."
+      },
+      {
+        question: "Is it safe?",
+        answer: "Safety depends on the platform. Check the domain, keep your MPIN private, and start with a small amount."
+      }
+    ],
+    content: `\nRS Matka is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "badshah-matka": {
+    title: "Badshah Matka | Badshah Matka Review & Safety Guide | DPSara777",
+    description: "Badshah Matka review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "Badshah Matka - Review & Safety Guide",
+    keywords: ["Badshah Matka", "badshah matka game"],
+    faqs: [
+      { question: "What is Badshah Matka?", answer: "Badshah Matka is a name used by an online number gaming platform. This page is an independent review." },
+      { question: "How do I avoid clone sites?", answer: "Read the domain letter by letter and save the official link." },
+      { question: "Does support ask for my MPIN?", answer: "No. No support team asks for your MPIN or OTP." }
+    ],
+    content: `\nBadshah Matka is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "tiger-game": {
+    title: "Tiger Game | Tiger Game Review & Safety Guide | DPSara777",
+    description: "Tiger Game review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "Tiger Game - Review & Safety Guide",
+    keywords: ["Tiger Game", "tiger game online"],
+    faqs: [
+      { question: "What is Tiger Game?", answer: "Tiger Game is a name used by an online gaming platform. This page is an independent review." },
+      { question: "How do I check the official site?", answer: "Read the domain letter by letter and save the official link." },
+      { question: "Is it safe?", answer: "Safety depends on the platform. Check the domain, keep your MPIN private, and start with a small amount." }
+    ],
+    content: `\nTiger Game is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "mannat-matka": {
+    title: "Mannat Matka | Mannat Matka Review & Safety Guide | DPSara777",
+    description: "Mannat Matka review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "Mannat Matka - Review & Safety Guide",
+    keywords: ["Mannat Matka", "mannat matka game"],
+    faqs: [
+      { question: "What is Mannat Matka?", answer: "Mannat Matka is a name used by an online number gaming platform. This page is an independent review." },
+      { question: "How do I avoid clone sites?", answer: "Read the domain letter by letter and save the official link." },
+      { question: "Does support ask for my MPIN?", answer: "No. No support team asks for your MPIN or OTP." }
+    ],
+    content: `\nMannat Matka is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "khatri555": {
+    title: "Khatri555 | Khatri555 Review & Safety Guide | DPSara777",
+    description: "Khatri555 review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "Khatri555 - Review & Safety Guide",
+    keywords: ["Khatri555", "khatri 555"],
+    faqs: [
+      { question: "What is Khatri555?", answer: "Khatri555 is a name used by an online gaming platform. This page is an independent review." },
+      { question: "How do I check the official site?", answer: "Read the domain letter by letter and save the official link." },
+      { question: "Is it safe?", answer: "Safety depends on the platform. Check the domain, keep your MPIN private, and start with a small amount." }
+    ],
+    content: `\nKhatri555 is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "matka777": {
+    title: "Matka777 | Matka777 Review & Safety Guide | DPSara777",
+    description: "Matka777 review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "Matka777 - Review & Safety Guide",
+    keywords: ["Matka777", "matka 777"],
+    faqs: [
+      { question: "What is Matka777?", answer: "Matka777 is a name used by an online number gaming platform. This page is an independent review." },
+      { question: "How do I avoid clone sites?", answer: "Read the domain letter by letter and save the official link." },
+      { question: "Does support ask for my MPIN?", answer: "No. No support team asks for your MPIN or OTP." }
+    ],
+    content: `\nMatka777 is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "monika-matka": {
+    title: "Monika Matka | Monika Matka Review & Safety Guide | DPSara777",
+    description: "Monika Matka review and safety guide. Learn how to check the official site, avoid clones, and play safely.",
+    h1: "Monika Matka - Review & Safety Guide",
+    keywords: ["Monika Matka", "monika matka game"],
+    faqs: [
+      { question: "What is Monika Matka?", answer: "Monika Matka is a name used by an online number gaming platform. This page is an independent review." },
+      { question: "How do I check the official site?", answer: "Read the domain letter by letter and save the official link." },
+      { question: "Is it safe?", answer: "Safety depends on the platform. Check the domain, keep your MPIN private, and start with a small amount." }
+    ],
+    content: `\nMonika Matka is a name many players search for. This page is an independent review and safety guide.\n\n### Check the domain\nRead the address bar before you type any number. Clone sites copy the look. Save the official link.\n\n### Account safety\nKeep your MPIN and OTP private.\n\n### Play with a limit\nSet a daily budget and stop when it ends.\n\n### DPSara777 as an alternative\nDPSara777 is a separate platform with live Matka results, charts and an official app. Compare both.\n    `,
+  },
+  "dpsara777-review": {
+    title: "DPSara777 Review | Honest DPSara777 Review & User Guide | DPSara777",
+    description: "Honest DPSara777 review. Learn what DPSara777 offers, how to log in, download the app, and use results and charts safely.",
+    h1: "DPSara777 Review",
+    keywords: ["Dpsara777 review", "Dpsara777 official", "Dpsara777 website", "Dpsara777 information"],
+    faqs: [
+      { question: "Is DPSara777 safe to use?", answer: "DPSara777 uses an MPIN login and keeps your wallet in one place. Keep your MPIN and OTP private and use only the official domain." },
+      { question: "What does DPSara777 offer?", answer: "Live Matka results, Jodi and Pana charts, daily guessing guides, and the official Android app." },
+      { question: "How do I start?", answer: "Sign up with your mobile number, set an MPIN, read the rules and rate table, then start with a small amount." }
+    ],
+    content: `\nThis is an honest DPSara777 review. It explains what the platform offers and how to use it safely.\n\n### Live results\nEvery regular market shows the Open Pana, Jodi and Close Pana as soon as they are declared.\n\n### Charts\nJodi and Pana charts keep years of records. Use them to study patterns before you book.\n\n### App\nDownload the official APK from this site. Keep your MPIN private.\n\n### Safety\nCheck the domain, keep your MPIN private, and set a daily budget.\n    `,
+  },
+  "dpsara777-contact": {
+    title: "DPSara777 Contact | Official DPSara777 Contact & Support | DPSara777",
+    description: "Official DPSara777 contact details. Find support channels, WhatsApp number, and how to reach the DPSara777 team safely.",
+    h1: "DPSara777 Contact & Support",
+    keywords: ["Dpsara777 contact", "Dpsara777 official", "Dpsara777 information", "DPSara contact"],
+    faqs: [
+      { question: "How do I contact DPSara777?", answer: "Use the contact details shown on the official website. The WhatsApp number is +91 8377 999 777." },
+      { question: "Does support ask for my MPIN?", answer: "No. Support never asks for your MPIN or OTP." },
+      { question: "Is the contact number official?", answer: "Yes. Use only the number shown on the official domain, DPSara777.com." }
+    ],
+    content: `\nThis page lists the official DPSara777 contact details.\n\n### Official channels\n- WhatsApp: +91 8377 999 777\n- Telegram: t.me/dpsara777\n- Website: DPSara777.com\n\n### Safety\nNo support team asks for your MPIN or OTP. If someone asks, it is a scam. Use only the numbers on the official domain.\n\n### When to contact\nContact support for login help, deposit or withdrawal status, and app install help. Keep your registered mobile number ready.\n    `,
+  },
+  "dpsara777-information": {
+    title: "DPSara777 Information | DPSara777 Info, Features & Guide | DPSara777",
+    description: "DPSara777 information page. Learn about the platform, its features, markets, app, and safe use in one place.",
+    h1: "DPSara777 Information",
+    keywords: ["Dpsara777 information", "Dpsara777 online", "Dpsara777 app", "Dpsara777 website", "Dpsara777 official"],
+    faqs: [
+      { question: "What is DPSara777?", answer: "DPSara777 is an online Satta Matka platform with live results, charts, guessing guides, and an official Android app." },
+      { question: "Which markets does it cover?", answer: "Kalyan, Milan, Rajdhani, Main Bazar, Time Bazar, Madhur, Sridevi and more." },
+      { question: "Is there an app?", answer: "Yes. The official Android APK is available from the download link on this site." }
+    ],
+    content: `\nDPSara777 is an online Satta Matka platform. This page gives the key information in one place.\n\n### Features\n- Live results for all regular markets.\n- Jodi and Pana charts with years of history.\n- Daily guessing guides and fix Jodi help.\n- Official Android app with result alerts.\n\n### Safe use\nCheck the domain, keep your MPIN private, and set a daily budget.\n    `,
+  },
+  "matka-app-review": {
+    title: "Matka App Review | Matka App Safety, Alternatives & Comparison | DPSara777",
+    description: "Matka app review with safety tips, alternatives and comparison. Learn how to pick a safe Matka app and avoid clones.",
+    h1: "Matka App Review & Safety Guide",
+    keywords: ["Matka app", "Matka Android app", "Matka app review", "Matka app alternatives", "Matka app comparison", "Matka app safety", "Matka app security"],
+    faqs: [
+      { question: "How do I pick a safe Matka app?", answer: "Download only from the official website. Check the app name and publisher. Keep your MPIN private." },
+      { question: "Are there Matka app alternatives?", answer: "Yes. You can use a mobile browser instead of an app. Compare speed, alerts and wallet features." },
+      { question: "How do I compare Matka apps?", answer: "Check result speed, chart quality, wallet safety, and support response. Test with a small amount first." }
+    ],
+    content: `\nA Matka app should show results fast, keep charts easy to read, and protect your account. This page reviews these points.\n\n### Safety checks\n- Download from the official site only.\n- Check the app name and publisher.\n- Keep your MPIN and OTP private.\n- Turn off the browser install permission after install.\n\n### Alternatives\nYou can play in a mobile browser. The app only makes results and alerts faster.\n\n### Comparison tips\nCompare result speed, chart quality, wallet safety, and support. Test with a small amount before you trust a new app.\n\n### DPSara777 app\nThe DPSara777 app keeps live results, charts and your wallet in one place. Download it from the official link on this site.\n    `,
+  },
+  "matka-website-review": {
+    title: "Matka Website Review | Matka Website Safety & Information | DPSara777",
+    description: "Matka website review with safety tips and information. Learn how to check a Matka website and avoid clone sites.",
+    h1: "Matka Website Review & Safety Guide",
+    keywords: ["Matka website", "Matka information", "Matka website review"],
+    faqs: [
+      { question: "How do I check a Matka website?", answer: "Read the domain letter by letter. Save the official link in your bookmarks." },
+      { question: "What should a good Matka website have?", answer: "Fast live results, clear charts, a rate table, and safe login." },
+      { question: "Is a Matka website safe?", answer: "Safety depends on the site. Check the domain, keep your MPIN private, and start small." }
+    ],
+    content: `\nA Matka website should show live results, clear charts, and a safe login. This page reviews these points.\n\n### Safety checks\n- Read the domain letter by letter.\n- Save the official link in your bookmarks.\n- Keep your MPIN and OTP private.\n\n### What to look for\n- Fast live results for all markets.\n- Jodi and Pana charts with history.\n- A clear rate table and game rules.\n- Safe deposit and withdrawal steps.\n\n### DPSara777\nDPSara777.com is the official domain. Check the address bar before you type your number.\n    `,
+  },
+  "matka-game-history": {
+    title: "Matka Game History | Matka Result & Chart Information | DPSara777",
+    description: "Matka game history with result and chart information. Learn how to read Jodi and Pana charts and study past results.",
+    h1: "Matka Game History & Chart Information",
+    keywords: ["Matka result information", "Matka chart information", "Kalyan Matka information", "Satta King information", "Matka game history", "number statistics", "historical number charts", "number game statistics"],
+    faqs: [
+      { question: "What is Matka game history?", answer: "It is the record of past open, Jodi and close values for each market." },
+      { question: "How do I read a Matka chart?", answer: "Read rows by date and columns by month. Look for repeated panels and pairs." },
+      { question: "Do old results control new results?", answer: "No. Old results are only a guide. Treat every guess as a chance." }
+    ],
+    content: `\nMatka game history is the record of past results. Charts keep these records in a grid.\n\n### Jodi chart\nShows the two digit pair for each day. Read one column down to see which pairs repeat in a month.\n\n### Pana chart\nShows the three digit panel for open and close. Read panels across the week to find repeated brackets.\n\n### How to use history\n- Compare a market with the same market from last month.\n- Note red pairs and cut families separately.\n- Write down what you see.\n- Remember that old results do not control new results.\n\n### DPSara777 charts\nThe DPSara777 chart pages keep several years of records for each regular market.\n    `,
+  },
+  "indian-number-games": {
+    title: "Indian Number Games | Online Number Games & Statistics | DPSara777",
+    description: "Indian number games guide covering online number games, guessing games, probability, statistics and Android gaming apps.",
+    h1: "Indian Number Games - Guide & Information",
+    keywords: ["Indian number games", "online number games", "number guessing games", "probability games", "Indian gaming apps", "online gaming information", "mobile gaming apps", "Android gaming applications", "Android entertainment games", "free Android games"],
+    faqs: [
+      { question: "What are Indian number games?", answer: "They are number-based games where you pick a number and a result decides the payout." },
+      { question: "Are they games of skill or chance?", answer: "They are games of chance. No number is ever sure." },
+      { question: "Can I play on Android?", answer: "Yes. Many platforms offer Android apps. Download only from the official site." }
+    ],
+    content: `\nIndian number games are number-based games. You pick a number, and a draw decides the result.\n\n### Common types\n- Single digit games.\n- Two digit pair (Jodi) games.\n- Three digit panel (Pana) games.\n- Mixed (Sangam) games.\n\n### Probability and statistics\nEach draw is independent. Past results do not control new results. Use charts only as a guide.\n\n### Android gaming apps\nMany platforms offer Android apps. Download only from the official site. Check the app name and publisher.\n\n### Safety\nSet a daily budget. Stop when it ends. Never play with money you need for something else.\n\n### DPSara777\nDPSara777 offers live results, charts and an official Android app for Satta Matka markets.\n    `,
+  },
 };
